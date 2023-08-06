@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Navbar */
+
+/* body {
+  background: rgb(238, 174, 202);
+  background: radial-gradient(
+    circle,
+    rgba(238, 174, 202, 0.5911680911680912) 0%,
+    rgba(206, 179, 213, 1) 33%,
+    rgba(148, 187, 233, 1) 100%
+  );
+} */
+
+.navbar-fixed {
+  @apply fixed z-50 bg-white bg-opacity-60 shadow-sm;
+  backdrop-filter: blur(4px);
+}
+
+.hotdog-menu {
+  @apply w-6 mx-auto h-[2px] my-[6px] block bg-blue-700;
+}
+
+.hotdog-menu:nth-child(2) {
+  @apply w-8 mx-auto bg-red-600;
+}
+
+.hotdog-menu-active > span:first-child {
+  @apply -rotate-45 bg-primary;
+}
+
+.hotdog-menu-active > span:last-child {
+  @apply rotate-45 bg-primary;
+}
+
+.hotdog-menu-active > span:nth-child(2) {
+  animation: scale-out-left 0.3s both;
+}
+@keyframes scale-out-left {
+  0% {
+    transform: scale(1);
+    transform-origin: 0% 50%;
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0);
+    transform-origin: 0% 50%;
+    opacity: 1;
+  }
+}
+
+/* Toggle Dark mode */
+/* #dark-toggle:checked ~ label div.toggle-circle {
+  @apply translate-x-3;
+} */
+
+/* Resume Button  */
+.cta {
+  @apply relative m-auto py-3 px-4;
+  transition: all 0.2s ease;
+  border: none;
+  background: none;
+}
+
+.cta:before {
+  @apply content-[''] absolute top-0 left-0 block rounded-[50px] w-[45px] h-[45px];
+  background: #b1dae7;
+  transition: all 0.3s ease;
+}
+
+.cta span {
+  @apply relative text-lg;
+  letter-spacing: 0.05em;
+  color: black;
+}
+
+.cta:hover:before {
+  @apply w-full bg-green-500;
+}
+
+.cta:active {
+  transform: scale(0.95);
+}

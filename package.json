@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-dev",
+  "version": "1.0.0",
+  "description": "Private Portfolio",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch "
+  },
+  "author": "Fadhil Abdul Fattah",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.3.3"
+  }
+}
