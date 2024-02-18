@@ -34,6 +34,15 @@ window.onscroll = () => {
   }
 };
 
+const yearDisplay = document.querySelector(".footer-date");
+
+const getCurrentYear = () => {
+  const year = new Date();
+  return year.getFullYear();
+};
+
+yearDisplay.textContent = `2023 - ${getCurrentYear()}`;
+
 // Dark mode toggle
 
 /* const darKtoggle = document.querySelector("#dark-toggle");
