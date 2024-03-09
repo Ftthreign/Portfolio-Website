@@ -22,7 +22,7 @@ window.onscroll = () => {
   const toTop = document.querySelector("#to-top");
   const fixedNav = headerNav.offsetTop;
 
-  if (window.pageYOffset > fixedNav) {
+  if (window.scrollY > fixedNav) {
     headerNav.classList.add("navbar-fixed");
     toTop.classList.remove("hidden");
     toTop.classList.add("block");
