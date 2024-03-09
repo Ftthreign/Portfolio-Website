@@ -8,12 +8,12 @@ hotdogMenu.addEventListener("click", () => {
   navMenu.classList.toggle("hidden");
 });
 
-/* window.addEventListener("click", (e) => {
+window.addEventListener("click", (e) => {
   if (e.target != hotdogMenu && e.target != navMenu) {
     hotdogMenu.classList.remove("hotdog-menu-active");
     navMenu.classList.add("hidden");
   }
-}); */
+});
 
 // Navbar Fixed
 
