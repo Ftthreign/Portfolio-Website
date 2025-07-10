@@ -86,7 +86,7 @@
         >
           <nav class="py-4">
             <div
-              class="bg-white/95 dark:bg-slate-800/95 backdrop-blur-md rounded-2xl shadow-xl border border-white/20 p-4 mx-2"
+              class="bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-white/20 p-4 mx-2"
             >
               <ul class="space-y-2" id="mobile-nav"></ul>
             </div>
@@ -103,9 +103,9 @@
 
     <!-- Hero Section -->
     <section
-      class="min-h-screen relative overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-900"
+      id="home"
+      class="min-h-screen relative overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100"
     >
-      <!-- Animated Background Elements -->
       <div class="absolute inset-0 overflow-hidden">
         <div
           class="absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse"
@@ -118,7 +118,6 @@
         ></div>
       </div>
 
-      <!-- Floating Icons -->
       <div class="absolute inset-0 overflow-hidden pointer-events-none">
         <i
           data-lucide="code"
@@ -142,22 +141,20 @@
         <div
           class="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20"
         >
-          <!-- Content Section -->
           <div class="flex-1 text-center lg:text-left space-y-8">
             <div class="space-y-4">
               <div
-                class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg"
+                class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg"
               >
                 <div
                   class="w-2 h-2 bg-blue-400 rounded-full animate-pulse"
                 ></div>
-                <span
-                  class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                <span class="text-sm font-medium text-slate-600"
                   >Available for work</span
                 >
               </div>
               <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold">
-                <span class="text-slate-800 dark:text-white">Hello, I'm</span>
+                <span class="text-slate-800">Hello, I'm</span>
                 <span
                   class="block bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mt-2"
                   >Fadhil Abdul Fattah</span
@@ -166,8 +163,7 @@
             </div>
 
             <div class="space-y-2">
-              <span
-                class="text-xl md:text-2xl text-slate-700 dark:text-slate-300 font-semibold"
+              <span class="text-xl md:text-2xl text-slate-700 font-semibold"
                 >I'm a
               </span>
               <div
@@ -182,18 +178,16 @@
 
             <div class="relative">
               <div
-                class="absolute -left-4 -top-2 text-6xl text-blue-200 dark:text-blue-800 font-serif"
+                class="absolute -left-4 -top-2 text-6xl text-blue-200 font-serif"
               >
                 "
               </div>
               <blockquote
-                class="text-lg md:text-xl text-slate-600 dark:text-slate-300 italic leading-relaxed pl-8 pr-4"
+                class="text-lg md:text-xl text-slate-600 italic leading-relaxed pl-8 pr-4"
               >
                 The technology you use impresses no one. The experience you
                 create with it is everything.
-                <footer
-                  class="text-base text-slate-500 dark:text-slate-400 mt-3 not-italic"
-                >
+                <footer class="text-base text-slate-500 mt-3 not-italic">
                   — Sean Gerety
                 </footer>
               </blockquote>
@@ -221,9 +215,7 @@
                 >
                   50+
                 </div>
-                <div class="text-sm text-slate-500 dark:text-slate-400">
-                  Projects
-                </div>
+                <div class="text-sm text-slate-500">Projects</div>
               </div>
               <div class="text-center">
                 <div
@@ -231,37 +223,56 @@
                 >
                   3+
                 </div>
-                <div class="text-sm text-slate-500 dark:text-slate-400">
-                  Years Exp
-                </div>
+                <div class="text-sm text-slate-500">Years Exp</div>
               </div>
             </div>
           </div>
 
-          <!-- Image Section -->
           <div class="flex-1 flex justify-center lg:justify-end">
             <div class="relative">
+              <!-- Efek neon/glow -->
               <div
                 class="absolute -inset-4 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 rounded-3xl blur-lg opacity-30 animate-pulse"
               ></div>
+
+              <!-- Card container -->
               <div
-                class="relative bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm rounded-3xl p-8 shadow-2xl border border-white/20"
+                class="relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 shadow-2xl border border-white/20"
               >
                 <div
-                  class="w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900 dark:to-purple-900 rounded-2xl flex items-center justify-center overflow-hidden"
+                  class="bg-[#1e1e2e] text-[#f8f8f2] font-mono rounded-xl shadow-2xl overflow-hidden w-full max-w-2xl mx-auto border border-[#2f2f40]"
                 >
                   <div
-                    class="w-full h-full bg-gradient-to-br from-blue-200 to-purple-200 dark:from-blue-800 dark:to-purple-800 rounded-2xl flex items-center justify-center animate-pulse"
+                    class="bg-[#2b2b3b] px-4 py-2 flex items-center gap-2 text-sm text-gray-300 border-b border-[#444]"
                   >
-                    <div class="text-6xl">
-                      <img
-                        src="dist/img/svg/img_section_hero-1.svg"
-                        width="480px"
-                        height="480px"
-                        alt=""
-                        srcset=""
-                      />
-                    </div>
+                    <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+                    <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                    <span class="ml-4 text-gray-400">details.json</span>
+                  </div>
+
+                  <div
+                    class="p-4 text-sm leading-relaxed overflow-auto max-h-[480px]"
+                  >
+                    <pre><code>{
+  <span class="text-pink-400">"name"</span>: <span class="text-green-400">"Fadhil Abdul Fattah"</span>,
+  <span class="text-pink-400">"title"</span>: <span class="text-green-400">"Software Developer"</span>,
+  <span class="text-pink-400">"location"</span>: <span class="text-green-400">"Bandar Lampung, Indonesia"</span>,
+  <span class="text-pink-400">"skills"</span>: [
+    <span class="text-green-400">"Kotlin"</span>,
+    <span class="text-green-400">"JavaScript"</span>,
+    <span class="text-green-400">"React"</span>,
+    <span class="text-green-400">"Next.js"</span>,
+    <span class="text-green-400">"Tailwind CSS"</span>,
+    <span class="text-green-400">"And Many More"</span>,
+  ],
+  <span class="text-pink-400">"interests"</span>: [
+    <span class="text-green-400">"Mobile Development"</span>,
+    <span class="text-green-400">"Web Development"</span>,
+    <span class="text-green-400">"Cloud Computing"</span>
+  ],
+  <span class="text-pink-400">"status"</span>: <span class="text-blue-400">"Available for collaboration"</span>
+}</code></pre>
                   </div>
                 </div>
               </div>
@@ -311,9 +322,7 @@
         <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <!-- Profile Image Section -->
           <div class="relative flex justify-center lg:justify-start">
-            <div
-              class="relative group hover:scale-110 transition-transform duration-700"
-            >
+            <div class="relative group transition-transform duration-700">
               <div class="absolute inset-0 -z-10">
                 <img
                   src="dist/img/svg/blob.svg"
@@ -321,11 +330,18 @@
                   class="w-80 h-80 md:w-96 md:h-96 animate-pulse"
                 />
               </div>
-              <div class="relative w-64 h-64 md:w-80 md:h-80 mx-auto">
-                <div
-                  class="absolute inset-4 bg-gradient-to-br from-white to-gray-100 rounded-3xl shadow-2xl border border-white/20 overflow-hidden flex items-center justify-center"
-                >
-                  <div class="text-8xl">👨‍💻</div>
+
+              <div
+                class="relative w-64 h-64 md:w-80 md:h-80 lg:w-[22rem] lg:h-[22rem] mx-auto"
+              >
+                <div class="text-8xl">
+                  <img
+                    src="dist/img/self.png"
+                    alt="Fadhil Abdul Fattah"
+                    width="720px"
+                    height="720px"
+                    class="w-full h-full object-cover rounded-3xl"
+                  />
                 </div>
                 <div
                   class="absolute -top-2 -right-2 bg-gradient-to-r from-green-400 to-emerald-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg animate-bounce"
@@ -336,6 +352,18 @@
                     ></div>
                     Available
                   </div>
+                </div>
+
+                <div
+                  class="absolute bottom-3 -left-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white px-4 py-2 rounded-full text-xs font-semibold shadow-md animate-fade-in-up"
+                >
+                  Informatics Engineering
+                </div>
+
+                <div
+                  class="absolute top-4 left-4 bg-gradient-to-r from-yellow-400 to-pink-500 text-white px-3 py-1.5 rounded-full text-xs font-semibold shadow-md animate-fade-in-down"
+                >
+                  Focus Mode
                 </div>
               </div>
             </div>
@@ -406,7 +434,6 @@
               </a>
             </div>
 
-            <!-- Fun Stats -->
             <div class="grid grid-cols-3 gap-4 pt-4">
               <div
                 class="text-center p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/20"
@@ -414,19 +441,9 @@
                 <div
                   class="text-2xl font-bold bg-gradient-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent"
                 >
-                  2024
+                  2022
                 </div>
                 <div class="text-sm text-slate-500">Started Coding</div>
-              </div>
-              <div
-                class="text-center p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/20"
-              >
-                <div
-                  class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent"
-                >
-                  ∞
-                </div>
-                <div class="text-sm text-slate-500">Learning</div>
               </div>
               <div
                 class="text-center p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/20"
@@ -447,7 +464,7 @@
     <!-- Skills Section -->
     <section
       id="skills"
-      class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-white via-blue-50 to-indigo-50 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-900"
+      class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-white via-blue-50 to-indigo-50"
     >
       <div class="absolute inset-0 overflow-hidden pointer-events-none">
         <div
@@ -462,13 +479,12 @@
       </div>
 
       <div class="container mx-auto px-4 relative z-10">
-        <!-- Header -->
         <div class="max-w-4xl mx-auto text-center mb-16">
           <div
-            class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-slate-800/80 backdrop-blur-md rounded-full border border-gray-200 dark:border-white/20 shadow-md mb-6"
+            class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur-md rounded-full border border-gray-200 shadow-md mb-6"
           >
             <div class="w-2 h-2 bg-red-400 rounded-full animate-pulse"></div>
-            <span class="text-sm font-medium text-slate-700 dark:text-slate-300"
+            <span class="text-sm font-medium text-slate-700"
               >Technical Expertise</span
             >
           </div>
@@ -483,201 +499,353 @@
           ></div>
         </div>
 
-        <!-- Grid Layout -->
-        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
-          <!-- Skill Cards (3/4) -->
-          <div
-            class="mx-auto lg:col-span-3 grid sm:grid-cols-2 xl:grid-cols-3 gap-6"
-          >
-            <!-- Languages -->
+        <div class="lg:col-span-3 flex justify-center">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Skill Cards (3/4) -->
             <div
-              class="group bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
+              class="mx-auto lg:col-span-3 grid sm:grid-cols-2 xl:grid-cols-3 gap-6 justify-center"
             >
-              <h3
-                class="text-xl font-semibold text-slate-800 dark:text-white mb-4"
-              >
-                Languages
-              </h3>
+              <!-- Languages -->
               <div
-                class="flex flex-wrap gap-3 text-base text-slate-700 dark:text-slate-300"
+                class="group relative bg-white border font-semibold border-gray-200 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
               >
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/javascript.svg"
-                    class="w-6 h-6"
-                  /><span>JavaScript</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/typescript-lang.svg"
-                    class="w-6 h-6"
-                  /><span>TypeScript</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img src="./dist/img/assets/Java.svg" class="w-6 h-6" /><span
-                    >Java</span
+                <div
+                  class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-pink-500 to-rose-500 rounded-l-xl"
+                ></div>
+                <div class="flex items-center gap-3 mb-4">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300"
                   >
+                    <span
+                      class="w-6 h-6 text-white flex items-center justify-center"
+                    >
+                      <i class="bx bx-code bx-sm"></i>
+                    </span>
+                  </div>
+                  <h3 class="text-xl font-bold text-slate-800">Languages</h3>
                 </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/python.svg"
-                    class="w-6 h-6"
-                  /><span>Python</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/cplusplus.svg"
-                    class="w-6 h-6"
-                  /><span>C++</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/dart-lang.svg"
-                    class="w-6 h-6"
-                  /><span>Dart</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/php-svgrepo-com.svg"
-                    class="w-6 h-6"
-                  /><span>PHP</span>
+                <div class="flex flex-wrap gap-3 text-base">
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/javascript.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-br from-yellow-400 to-yellow-600 bg-clip-text text-transparent"
+                    >
+                      JavaScript
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/typescript-lang.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-br from-blue-400 to-blue-600 bg-clip-text text-transparent"
+                    >
+                      TypeScript
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img src="./dist/img/assets/Java.svg" class="w-6 h-6" />
+                    <span
+                      class="bg-gradient-to-br from-red-400 to-orange-500 bg-clip-text text-transparent"
+                    >
+                      Java
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img src="./dist/img/assets/python.svg" class="w-6 h-6" />
+                    <span
+                      class="bg-gradient-to-br from-blue-500 to-green-400 bg-clip-text text-transparent"
+                    >
+                      Python
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/cplusplus.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-br from-blue-500 to-gray-700 bg-clip-text text-transparent"
+                    >
+                      C++
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/dart-lang.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-br from-cyan-500 to-cyan-700 bg-clip-text text-transparent"
+                    >
+                      Dart
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/php-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-br from-indigo-400 to-indigo-700 bg-clip-text text-transparent"
+                    >
+                      PHP
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/kotlin-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-br from-purple-500 to-pink-500 bg-clip-text text-transparent"
+                    >
+                      Kotlin
+                    </span>
+                  </div>
                 </div>
               </div>
-            </div>
 
-            <!-- Frameworks -->
-            <div
-              class="group bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
-            >
-              <h3
-                class="text-xl font-semibold text-slate-800 dark:text-white mb-4"
-              >
-                Frameworks
-              </h3>
+              <!-- Frameworks & Libraries -->
               <div
-                class="flex flex-wrap gap-3 text-base text-slate-700 dark:text-slate-300"
+                class="group relative bg-white font-semibold border border-gray-200 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
               >
-                <div class="flex items-center gap-2">
-                  <img src="./dist/img/assets/react.svg" class="w-6 h-6" /><span
-                    >React</span
+                <div
+                  class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-yellow-500 to-amber-500 rounded-l-xl"
+                ></div>
+                <div class="flex items-center gap-3 mb-4">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-gradient-to-r from-yellow-400 to-amber-500 flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300"
                   >
+                    <span
+                      class="w-6 h-6 text-white flex items-center justify-center"
+                    >
+                      <i class="bx bx-cog bx-sm"></i>
+                    </span>
+                  </div>
+                  <h3 class="text-xl font-bold text-slate-800">
+                    Frameworks and Libraries
+                  </h3>
                 </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/nodedotjs-color.svg"
-                    class="w-6 h-6"
-                  /><span>Node.js</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/flutter-framework.svg"
-                    class="w-6 h-6"
-                  /><span>Flutter</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/tailwindcss-icon.svg"
-                    class="w-6 h-6"
-                  /><span>Tailwind CSS</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/bootstrap-color.svg"
-                    class="w-6 h-6"
-                  /><span>Bootstrap</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Tools -->
-            <div
-              class="group bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
-            >
-              <h3
-                class="text-xl font-semibold text-slate-800 dark:text-white mb-4"
-              >
-                Tools
-              </h3>
-              <div
-                class="flex flex-wrap gap-3 text-base text-slate-700 dark:text-slate-300"
-              >
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/git-color.svg"
-                    class="w-6 h-6"
-                  /><span>Git</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/visualstudiocode-color.svg"
-                    class="w-6 h-6"
-                  /><span>VS Code</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/github-color.svg"
-                    class="w-6 h-6"
-                  /><span>GitHub</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Markup -->
-            <div
-              class="group bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
-            >
-              <h3
-                class="text-xl font-semibold text-slate-800 dark:text-white mb-4"
-              >
-                Markup
-              </h3>
-              <div
-                class="flex flex-wrap gap-3 text-base text-slate-700 dark:text-slate-300"
-              >
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/html5-color.svg"
-                    class="w-6 h-6"
-                  /><span>HTML5</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/css3-color.svg"
-                    class="w-6 h-6"
-                  /><span>CSS3</span>
+                <div class="flex flex-wrap gap-3 text-base">
+                  <div class="flex items-center gap-2">
+                    <img src="./dist/img/assets/react.svg" class="w-6 h-6" />
+                    <span
+                      class="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent"
+                      >React.js</span
+                    >
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/nodedotjs-color.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-r from-green-400 to-emerald-600 bg-clip-text text-transparent"
+                      >Node.js</span
+                    >
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/nextjs-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-r from-slate-600 to-black bg-clip-text text-transparent"
+                      >Next.js</span
+                    >
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/flutter-framework.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-r from-blue-400 to-cyan-500 bg-clip-text text-transparent"
+                      >Flutter</span
+                    >
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/tailwindcss-icon.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-r from-teal-400 to-cyan-500 bg-clip-text text-transparent"
+                      >Tailwind CSS</span
+                    >
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img
+                      src="./dist/img/assets/bootstrap-color.svg"
+                      class="w-6 h-6"
+                    />
+                    <span
+                      class="bg-gradient-to-r from-indigo-500 to-purple-700 bg-clip-text text-transparent"
+                      >Bootstrap</span
+                    >
+                  </div>
                 </div>
               </div>
-            </div>
 
-            <!-- Database -->
-            <div
-              class="group bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
-            >
-              <h3
-                class="text-xl font-semibold text-slate-800 dark:text-white mb-4"
-              >
-                Database
-              </h3>
+              <!-- Tools and infrastructure -->
               <div
-                class="flex flex-wrap gap-3 text-base text-slate-700 dark:text-slate-300"
+                class="group relative bg-white font-semibold border border-gray-200 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
               >
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/mysql-logo-svgrepo-com.svg"
-                    class="w-6 h-6"
-                  /><span>MySQL</span>
+                <div
+                  class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-purple-500 to-indigo-500 rounded-l-xl"
+                ></div>
+                <div class="flex items-center gap-3 mb-4">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-500 flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300"
+                  >
+                    <span
+                      class="w-6 h-6 text-white flex items-center justify-center"
+                    >
+                      <i class="bx bx-desktop bx-sm"></i>
+                    </span>
+                  </div>
+                  <h3 class="text-xl font-bold text-slate-800">
+                    Tools & Infrastructure
+                  </h3>
                 </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/mongodb-svgrepo-com.svg"
-                    class="w-6 h-6"
-                  /><span>MongoDB</span>
+                <div class="flex flex-wrap gap-3 text-base">
+                  <div class="flex items-center gap-2 text-orange-500">
+                    <img
+                      src="./dist/img/assets/git-color.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>Git</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-sky-500">
+                    <img
+                      src="./dist/img/assets/visualstudiocode-color.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>VS Code</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-gray-800">
+                    <img
+                      src="./dist/img/assets/github-color.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>GitHub</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-orange-500">
+                    <img
+                      src="./dist/img/assets/figma-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>Figma</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-sky-500">
+                    <img
+                      src="./dist/img/assets/docker-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>Docker</span>
+                  </div>
                 </div>
-                <div class="flex items-center gap-2">
-                  <img
-                    src="./dist/img/assets/prisma-svgrepo-com.svg"
-                    class="w-6 h-6"
-                  /><span>Prisma</span>
+              </div>
+
+              <!-- Markup -->
+              <div
+                class="group bg-white font-semibold border border-gray-200 shadow-md p-6 rounded-xl hover:shadow-xl transition-all relative"
+              >
+                <div
+                  class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-orange-500 to-red-500 rounded-l-xl"
+                ></div>
+                <div class="flex items-center gap-3 mb-4">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-gradient-to-r from-orange-500 to-red-500 flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300"
+                  >
+                    <span
+                      class="w-6 h-6 text-white flex items-center justify-center"
+                    >
+                      <i class="bx bx-code-curly bx-sm"></i>
+                    </span>
+                  </div>
+                  <h3 class="text-xl font-bold text-slate-800">Markup</h3>
+                </div>
+                <div class="flex flex-wrap gap-3 text-base text-slate-700">
+                  <div class="flex items-center gap-2 text-orange-500">
+                    <img
+                      src="./dist/img/assets/html5-color.svg"
+                      class="w-6 h-6"
+                    /><span>HTML5</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-blue-500">
+                    <img
+                      src="./dist/img/assets/css3-color.svg"
+                      class="w-6 h-6"
+                    /><span>CSS3</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-purple-600">
+                    <img
+                      src="./dist/img/assets/xml-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    /><span>XML</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-yellow-600">
+                    <img
+                      src="./dist/img/assets/light-yaml-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    /><span>YAML</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-emerald-600">
+                    <img
+                      src="./dist/img/assets/toml-16-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    /><span>TOML</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Database -->
+              <div
+                class="group relative bg-white font-semibold border border-gray-200 shadow-md p-6 rounded-xl hover:shadow-xl transition-all"
+              >
+                <div
+                  class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-sky-500 to-cyan-500 rounded-l-xl"
+                ></div>
+                <div class="flex items-center gap-3 mb-4">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300"
+                  >
+                    <span
+                      class="w-6 h-6 text-white flex items-center justify-center"
+                    >
+                      <i class="bx bx-data bx-sm"></i>
+                    </span>
+                  </div>
+                  <h3 class="text-xl font-bold text-slate-800">Database</h3>
+                </div>
+                <div class="flex flex-wrap gap-3 text-base">
+                  <div class="flex items-center gap-2 text-blue-600">
+                    <img
+                      src="./dist/img/assets/mysql-logo-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>MySQL</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-green-600">
+                    <img
+                      src="./dist/img/assets/mongodb-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>MongoDB</span>
+                  </div>
+                  <div class="flex items-center gap-2 text-indigo-500">
+                    <img
+                      src="./dist/img/assets/prisma-svgrepo-com.svg"
+                      class="w-6 h-6"
+                    />
+                    <span>Prisma</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -689,7 +857,7 @@
     <!-- Project Section -->
     <section
       id="project"
-      class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-slate-50 via-purple-50 to-pink-50 dark:from-slate-900 dark:via-purple-900 dark:to-slate-800"
+      class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-slate-50 via-purple-50 to-pink-50"
     >
       <div class="absolute inset-0 overflow-hidden pointer-events-none">
         <div
@@ -707,15 +875,12 @@
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-16">
             <div
-              class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg mb-6"
+              class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg mb-6"
             >
               <div
                 class="w-2 h-2 bg-green-400 rounded-full animate-pulse"
               ></div>
-              <span
-                class="text-sm font-medium text-slate-600 dark:text-slate-300"
-                >My Work</span
-              >
+              <span class="text-sm font-medium text-slate-600">My Work</span>
             </div>
             <h2 class="text-4xl md:text-5xl font-bold mb-4">
               <span
@@ -727,9 +892,7 @@
             <div
               class="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full mx-auto mb-8"
             ></div>
-            <p
-              class="text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto"
-            >
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
               Explore my latest projects showcasing modern web development,
               creative solutions, and technical expertise. Each project
               represents a unique challenge and a step forward in my journey.
@@ -738,7 +901,7 @@
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div
-              class="group rounded-xl overflow-hidden shadow-xl bg-white dark:bg-slate-800 transform transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl flex flex-col"
+              class="group rounded-xl overflow-hidden shadow-xl bg-white transform transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl flex flex-col"
             >
               <div class="relative overflow-hidden">
                 <img
@@ -756,22 +919,16 @@
                 </div>
               </div>
               <div class="px-6 py-4 flex flex-col flex-grow">
-                <h3
-                  class="font-bold text-xl mb-2 text-slate-800 dark:text-white"
-                >
+                <h3 class="font-bold text-xl mb-2 text-slate-800">
                   Comic Workspace
                 </h3>
-                <p
-                  class="text-gray-700 dark:text-slate-300 text-base flex-grow"
-                >
+                <p class="text-gray-700 text-base flex-grow">
                   A platform to display a list of recommended comics for
                   reading, designed with an intuitive user interface.
                 </p>
-                <div
-                  class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"
-                >
+                <div class="mt-4 pt-4 border-t border-slate-200">
                   <button
-                    class="px-4 py-2 text-sm font-semibold rounded-full border border-purple-300 bg-purple-50 text-purple-800 dark:border-purple-600 dark:bg-purple-950 dark:text-purple-300 cursor-default opacity-80"
+                    class="px-4 py-2 text-sm font-semibold rounded-full border border-purple-300 bg-purple-50 text-purple-800 cursor-default opacity-80"
                   >
                     Coming Soon!
                   </button>
@@ -780,7 +937,7 @@
             </div>
 
             <div
-              class="group rounded-xl overflow-hidden shadow-xl bg-white dark:bg-slate-800 transform transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl flex flex-col"
+              class="group rounded-xl overflow-hidden shadow-xl bg-white transform transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl flex flex-col"
             >
               <div class="relative overflow-hidden">
                 <img
@@ -798,25 +955,19 @@
                 </div>
               </div>
               <div class="px-6 py-4 flex flex-col flex-grow">
-                <h3
-                  class="font-bold text-xl mb-2 text-slate-800 dark:text-white"
-                >
+                <h3 class="font-bold text-xl mb-2 text-slate-800">
                   Image Processing
                 </h3>
-                <p
-                  class="text-gray-700 dark:text-slate-300 text-base flex-grow"
-                >
+                <p class="text-gray-700 text-base flex-grow">
                   An application for various image processing tasks, including
                   filters, edge detection, and visual enhancements.
                 </p>
-                <div
-                  class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"
-                >
+                <div class="mt-4 pt-4 border-t border-slate-200">
                   <a
                     href="https://github.com/Ftthreign/image-processing-python"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="inline-block px-4 py-2 text-sm text-purple-600 font-semibold rounded-full border border-purple-200 dark:border-purple-700 hover:text-white hover:bg-purple-600 hover:border-transparent focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 transition duration-300 dark:hover:bg-purple-700 dark:text-purple-300"
+                    class="inline-block px-4 py-2 text-sm text-purple-600 font-semibold rounded-full border border-purple-200 hover:text-white hover:bg-purple-600 hover:border-transparent focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 transition duration-300"
                   >
                     Go to Repository
                   </a>
@@ -825,7 +976,7 @@
             </div>
 
             <div
-              class="group rounded-xl overflow-hidden shadow-xl bg-white dark:bg-slate-800 transform transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl flex flex-col"
+              class="group rounded-xl overflow-hidden shadow-xl bg-white transform transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl flex flex-col"
             >
               <div class="relative overflow-hidden">
                 <img
@@ -843,26 +994,20 @@
                 </div>
               </div>
               <div class="px-6 py-4 flex flex-col flex-grow">
-                <h3
-                  class="font-bold text-xl mb-2 text-slate-800 dark:text-white"
-                >
+                <h3 class="font-bold text-xl mb-2 text-slate-800">
                   MateCritics - Film
                 </h3>
-                <p
-                  class="text-gray-700 dark:text-slate-300 text-base flex-grow"
-                >
+                <p class="text-gray-700 text-base flex-grow">
                   An Anime/Movie search and rating application built with React
                   and TypeScript, allowing ratings without requiring login or
                   session.
                 </p>
-                <div
-                  class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"
-                >
+                <div class="mt-4 pt-4 border-t border-slate-200">
                   <a
                     href="https://matecritic-film.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="inline-block px-4 py-2 text-sm text-purple-600 font-semibold rounded-full border border-purple-200 dark:border-purple-700 hover:text-white hover:bg-purple-600 hover:border-transparent focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 transition duration-300 dark:hover:bg-purple-700 dark:text-purple-300"
+                    class="inline-block px-4 py-2 text-sm text-purple-600 font-semibold rounded-full border border-purple-200 hover:text-white hover:bg-purple-600 hover:border-transparent focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 transition duration-300"
                   >
                     Go to Site
                   </a>
@@ -871,7 +1016,7 @@
             </div>
 
             <div
-              class="group rounded-xl overflow-hidden shadow-xl bg-slate-100 dark:bg-slate-700 transform transition-all duration-300 hover:scale-[1.01] flex flex-col border-dashed border-2 border-slate-300 dark:border-slate-600"
+              class="group rounded-xl overflow-hidden shadow-xl bg-slate-100 transform transition-all duration-300 hover:scale-[1.01] flex flex-col border-dashed border-2 border-slate-300"
             >
               <div class="relative overflow-hidden">
                 <img
@@ -887,22 +1032,16 @@
                 </div>
               </div>
               <div class="px-6 py-4 flex flex-col flex-grow text-center">
-                <h3
-                  class="font-bold text-xl mb-2 text-slate-600 dark:text-slate-300"
-                >
+                <h3 class="font-bold text-xl mb-2 text-slate-600">
                   New Project
                 </h3>
-                <p
-                  class="text-gray-600 dark:text-slate-400 text-base flex-grow"
-                >
+                <p class="text-gray-600 text-base flex-grow">
                   Stay tuned for an exciting new project currently in
                   development!
                 </p>
-                <div
-                  class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"
-                >
+                <div class="mt-4 pt-4 border-t border-slate-200">
                   <button
-                    class="px-4 py-2 text-sm font-semibold rounded-full border border-slate-300 bg-slate-200 text-slate-600 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-400 cursor-not-allowed opacity-70"
+                    class="px-4 py-2 text-sm font-semibold rounded-full border border-slate-300 bg-slate-200 text-slate-600 cursor-not-allowed opacity-70"
                     disabled
                   >
                     Under Development
@@ -912,7 +1051,7 @@
             </div>
 
             <div
-              class="group rounded-xl overflow-hidden shadow-xl bg-slate-100 dark:bg-slate-700 transform transition-all duration-300 hover:scale-[1.01] flex flex-col border-dashed border-2 border-slate-300 dark:border-slate-600"
+              class="group rounded-xl overflow-hidden shadow-xl bg-slate-100 transform transition-all duration-300 hover:scale-[1.01] flex flex-col border-dashed border-2 border-slate-300"
             >
               <div class="relative overflow-hidden">
                 <img
@@ -928,22 +1067,16 @@
                 </div>
               </div>
               <div class="px-6 py-4 flex flex-col flex-grow text-center">
-                <h3
-                  class="font-bold text-xl mb-2 text-slate-600 dark:text-slate-300"
-                >
+                <h3 class="font-bold text-xl mb-2 text-slate-600">
                   Next Big Thing
                 </h3>
-                <p
-                  class="text-gray-600 dark:text-slate-400 text-base flex-grow"
-                >
+                <p class="text-gray-600 text-base flex-grow">
                   A new innovative solution is on its way. Keep an eye out for
                   updates!
                 </p>
-                <div
-                  class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"
-                >
+                <div class="mt-4 pt-4 border-t border-slate-200">
                   <button
-                    class="px-4 py-2 text-sm font-semibold rounded-full border border-slate-300 bg-slate-200 text-slate-600 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-400 cursor-not-allowed opacity-70"
+                    class="px-4 py-2 text-sm font-semibold rounded-full border border-slate-300 bg-slate-200 text-slate-600 cursor-not-allowed opacity-70"
                     disabled
                   >
                     Under Development
@@ -953,7 +1086,7 @@
             </div>
 
             <div
-              class="group rounded-xl overflow-hidden shadow-xl bg-slate-100 dark:bg-slate-700 transform transition-all duration-300 hover:scale-[1.01] flex flex-col border-dashed border-2 border-slate-300 dark:border-slate-600"
+              class="group rounded-xl overflow-hidden shadow-xl bg-slate-100 transform transition-all duration-300 hover:scale-[1.01] flex flex-col border-dashed border-2 border-slate-300"
             >
               <div class="relative overflow-hidden">
                 <img
@@ -969,22 +1102,16 @@
                 </div>
               </div>
               <div class="px-6 py-4 flex flex-col flex-grow text-center">
-                <h3
-                  class="font-bold text-xl mb-2 text-slate-600 dark:text-slate-300"
-                >
+                <h3 class="font-bold text-xl mb-2 text-slate-600">
                   Future Innovations
                 </h3>
-                <p
-                  class="text-gray-600 dark:text-slate-400 text-base flex-grow"
-                >
+                <p class="text-gray-600 text-base flex-grow">
                   More exciting projects are in the pipeline, pushing the
                   boundaries.
                 </p>
-                <div
-                  class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"
-                >
+                <div class="mt-4 pt-4 border-t border-slate-200">
                   <button
-                    class="px-4 py-2 text-sm font-semibold rounded-full border border-slate-300 bg-slate-200 text-slate-600 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-400 cursor-not-allowed opacity-70"
+                    class="px-4 py-2 text-sm font-semibold rounded-full border border-slate-300 bg-slate-200 text-slate-600 cursor-not-allowed opacity-70"
                     disabled
                   >
                     Under Development
@@ -998,90 +1125,49 @@
     </section>
 
     <!-- Certification Section-->
-    <section id="certification" class="pt-36 pb-32">
-      <div class="">
-        <div class="w-full px-4">
-          <div class="max-w-xl mx-auto mb-16">
-            <h4
-              class="font-semibold relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-[7.85rem] after:h-[3px] after:rounded-sm after:bg-blue-700 lg:mt-10 text-2xl mb-10"
+    <section id="certification" class="py-20 lg:py-32 relative overflow-hidden">
+      <div class="container mx-auto px-4 relative z-10">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+          <div
+            class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg mb-6"
+          >
+            <i data-lucide="award" class="w-4 h-4 text-yellow-500"></i>
+            <span class="text-sm font-medium text-slate-600 dark:text-slate-300"
+              >Achievements</span
             >
-              Certificate
-            </h4>
           </div>
-          <div class="flex flex-wrap justify-center gap-10">
-            <div class="px-6 py-4 flex justify-center">
-              <div class="text-center">
-                <img
-                  src="./dist/img/certificate/certificate-1.jpg"
-                  alt="FreeCodeCamp-1"
-                  width="400"
-                  class="block rounded"
-                />
-                <h2 class="font-semibold text-lg mb-2">
-                  Responsive Web Design
-                </h2>
-                <p class="text-slate-800">FreeCodeCamp</p>
-              </div>
-            </div>
-            <div class="px-6 py-4 flex justify-center">
-              <div class="text-center">
-                <img
-                  src="./dist/img/certificate/certificate-2.jpg"
-                  alt="dicoding-1"
-                  width="400"
-                  class="block rounded"
-                />
-                <h2 class="font-semibold text-lg mb-2">
-                  Cloud Practitioner Essentials
-                </h2>
-                <p class="text-slate-800">Dicoding</p>
-              </div>
-            </div>
-            <div class="px-6 py-4 flex justify-center">
-              <div class="text-center">
-                <img
-                  src="./dist/img/certificate/certificate-3.jpg"
-                  alt=""
-                  width="400"
-                  class="block rounded"
-                />
-                <h2 class="font-semibold text-lg mb-2">Javascript Dasar</h2>
-                <p class="text-slate-800">Dicoding</p>
-              </div>
-            </div>
-            <div class="px-6 py-4 flex justify-center">
-              <div class="text-center">
-                <img
-                  src="./dist/img/certificate/certificate-4.jpg"
-                  alt=""
-                  width="400"
-                  class="block rounded"
-                />
-                <h2 class="font-semibold text-lg mb-2">Google Analytics</h2>
-                <p class="text-slate-800">Great Learning</p>
-              </div>
-            </div>
-            <div class="px-6 py-4 flex justify-center">
-              <div class="text-center">
-                <img
-                  src="./dist/img/certificate/certificate-5.jpg"
-                  alt=""
-                  width="400"
-                  class="block rounded"
-                />
-                <h2 class="font-semibold text-lg mb-2">Introduction to Java</h2>
-                <p class="text-slate-800">Sololearn</p>
-              </div>
-            </div>
-          </div>
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">
+            <span
+              class="bg-gradient-to-r from-yellow-600 via-orange-600 to-red-600 bg-clip-text text-transparent"
+            >
+              Certifications & Awards
+            </span>
+          </h2>
+          <div
+            class="w-24 h-1 bg-gradient-to-r from-yellow-500 to-orange-500 rounded-full mx-auto mb-8"
+          ></div>
+          <p
+            class="text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto"
+          >
+            Professional certifications and achievements that validate my
+            expertise in modern technologies
+          </p>
         </div>
+        <div
+          id="category-filters"
+          class="flex flex-wrap justify-center gap-3 mb-12"
+        ></div>
+        <div
+          id="certificates-grid"
+          class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+        ></div>
       </div>
     </section>
 
     <!-- Contact Section -->
     <section
       id="contact"
-      class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-slate-50 via-teal-50 to-cyan-50 dark:from-slate-900 dark:via-teal-900 dark:to-cyan-900"
+      class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-slate-50 via-teal-50 to-cyan-50"
     >
       <div class="absolute inset-0 overflow-hidden">
         <div
@@ -1164,13 +1250,12 @@
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-16">
             <div
-              class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg mb-6"
+              class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg mb-6"
             >
               <div
                 class="w-2 h-2 bg-slate-400 rounded-full animate-pulse"
               ></div>
-              <span
-                class="text-sm font-medium text-slate-600 dark:text-slate-300"
+              <span class="text-sm font-medium text-slate-600"
                 >Let's Connect</span
               >
             </div>
@@ -1180,9 +1265,7 @@
             <div
               class="w-24 h-1 bg-gradient-to-r from-teal-500 to-cyan-500 rounded-full mx-auto mb-8"
             ></div>
-            <p
-              class="text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto"
-            >
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
               Have a project in mind or just want to chat? I'd love to hear from
               you. Let's create something amazing together!
             </p>
@@ -1227,7 +1310,7 @@
               <div class="hidden lg:block">
                 <div class="relative">
                   <div
-                    class="w-80 h-80 bg-gradient-to-br from-teal-100 to-cyan-100 dark:from-teal-900 dark:to-cyan-900 rounded-3xl flex items-center justify-center overflow-hidden"
+                    class="w-80 h-80 bg-gradient-to-br from-teal-100 to-cyan-100 rounded-3xl flex items-center justify-center overflow-hidden"
                   >
                     <div class="text-8xl opacity-30">📧</div>
                   </div>
@@ -1242,17 +1325,15 @@
 
             <div class="space-y-8">
               <div
-                class="bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm border border-white/20 shadow-xl rounded-lg"
+                class="bg-white/90 /90 backdrop-blur-sm border border-white/20 shadow-xl rounded-lg"
               >
                 <div class="p-8">
                   <div id="contactFormContent">
                     <div class="mb-8">
-                      <h3
-                        class="text-2xl font-bold text-slate-800 dark:text-white mb-2"
-                      >
+                      <h3 class="text-2xl font-bold text-slate-800 mb-2">
                         Send me a message
                       </h3>
-                      <p class="text-slate-600 dark:text-slate-300">
+                      <p class="text-slate-600">
                         Fill out the form below and I'll get back to you as soon
                         as possible.
                       </p>
@@ -1262,7 +1343,7 @@
                         <div class="space-y-2">
                           <label
                             for="name"
-                            class="text-sm font-medium text-slate-700 dark:text-slate-300"
+                            class="text-sm font-medium text-slate-700"
                           >
                             Your Name <span class="text-red-600">*</span>
                           </label>
@@ -1278,7 +1359,7 @@
                               name="name"
                               type="text"
                               value=""
-                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 pl-10 bg-white dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:border-teal-500 focus:ring-teal-500"
+                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 pl-10 bg-white border-slate-300 focus:border-teal-500 focus:ring-teal-500"
                               placeholder="John Doe"
                               required
                             />
@@ -1288,7 +1369,7 @@
                         <div class="space-y-2">
                           <label
                             for="email"
-                            class="text-sm font-medium text-slate-700 dark:text-slate-300"
+                            class="text-sm font-medium text-slate-700"
                           >
                             Email Address <span class="text-red-600">*</span>
                           </label>
@@ -1303,7 +1384,7 @@
                               name="email"
                               type="email"
                               value=""
-                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 pl-10 bg-white dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:border-teal-500 focus:ring-teal-500"
+                              class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 pl-10 bg-white border-slate-300 focus:border-teal-500 focus:ring-teal-500"
                               placeholder="john@example.com"
                               required
                             />
@@ -1314,7 +1395,7 @@
                       <div class="space-y-2">
                         <label
                           for="message"
-                          class="text-sm font-medium text-slate-700 dark:text-slate-300"
+                          class="text-sm font-medium text-slate-700"
                         >
                           Your Message <span class="text-red-600">*</span>
                         </label>
@@ -1328,7 +1409,7 @@
                             id="message"
                             name="message"
                             value=""
-                            class="flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 pl-10 min-h-32 bg-white dark:bg-slate-700 border-slate-300 dark:border-slate-600 focus:border-teal-500 focus:ring-teal-500 resize-none"
+                            class="flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 pl-10 min-h-32 bg-white border-slate-300 focus:border-teal-500 focus:ring-teal-500 resize-none"
                             placeholder="Tell me about your project or just say hello..."
                             required
                           ></textarea>
@@ -1374,17 +1455,15 @@
                         ></path>
                       </svg>
                     </div>
-                    <h3
-                      class="text-2xl font-bold text-slate-800 dark:text-white mb-2"
-                    >
+                    <h3 class="text-2xl font-bold text-slate-800 mb-2">
                       Message Sent!
                     </h3>
-                    <p class="text-slate-600 dark:text-slate-300 mb-4">
+                    <p class="text-slate-600 mb-4">
                       Thank you for reaching out. I'll get back to you within 24
                       hours.
                     </p>
                     <div
-                      class="flex items-center justify-center gap-2 text-sm text-slate-500 dark:text-slate-400"
+                      class="flex items-center justify-center gap-2 text-sm text-slate-500"
                     >
                       <svg
                         class="w-4 h-4"
@@ -1440,8 +1519,11 @@
                     <div
                       class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg"
                     >
-                      <!-- Replace with Sparkles Icon SVG -->
-                      <svg class="w-6 h-6 text-white">...</svg>
+                      <img
+                        src="dist/img/svg/personal_icon.svg"
+                        alt="Ftthreign Icon"
+                        srcset=""
+                      />
                     </div>
                     <div
                       class="absolute -inset-1 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl blur opacity-30"
@@ -1597,6 +1679,7 @@
 
     <!-- Script -->
     <script src="dist/js/navbar.js"></script>
+    <script src="dist/js/certification.js"></script>
     <script src="dist/js/contact.js"></script>
     <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
@@ -1611,9 +1694,10 @@
           "Mobile Developer",
           "IT Enthusiast",
           "Full Stack Developer",
+          "Cloud Engineer",
           "Student",
         ],
-        typeSpeed: 70,
+        typeSpeed: 60,
         loop: true,
       });
 
