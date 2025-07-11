@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "title": "Responsive Web Design",
+    "issuer": "FreeCodeCamp",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.jpg",
+    "category": "Web Development",
+    "skills": ["HTML5", "CSS3", "Responsive Design"],
+    "color": "from-blue-500 to-cyan-500",
+    "issuerLogo": "🏕️",
+    "credentialUrl": "#",
+    "description": "Comprehensive certification covering modern responsive web design principles and best practices."
+  },
+  {
+    "id": 2,
+    "title": "Cloud Practitioner Essentials",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-2.jpg",
+    "category": "Cloud Computing",
+    "skills": ["AWS", "Cloud Architecture", "DevOps"],
+    "color": "from-orange-500 to-red-500",
+    "issuerLogo": "☁️",
+    "credentialUrl": "#",
+    "description": "Essential cloud computing concepts and AWS fundamentals for modern application deployment."
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Fundamentals",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-3.jpg",
+    "category": "Programming",
+    "skills": ["JavaScript", "ES6+", "DOM Manipulation"],
+    "color": "from-yellow-500 to-orange-500",
+    "issuerLogo": "📚",
+    "credentialUrl": "#",
+    "description": "Core JavaScript programming concepts including modern ES6+ features and best practices."
+  },
+  {
+    "id": 4,
+    "title": "Google Analytics Certified",
+    "issuer": "Great Learning",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-4.jpg",
+    "category": "Analytics",
+    "skills": ["Google Analytics", "Data Analysis", "Web Metrics"],
+    "color": "from-green-500 to-emerald-500",
+    "issuerLogo": "📊",
+    "credentialUrl": "#",
+    "description": "Advanced web analytics and data-driven decision making using Google Analytics platform."
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Java",
+    "issuer": "Sololearn",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.jpg",
+    "category": "Programming",
+    "skills": ["Java", "OOP", "Software Development"],
+    "color": "from-purple-500 to-pink-500",
+    "issuerLogo": "☕",
+    "credentialUrl": "#",
+    "description": "Object-oriented programming fundamentals and Java development best practices."
+  },
+  {
+    "id": 6,
+    "title": "Introduction to Java",
+    "issuer": "Sololearn",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.jpg",
+    "category": "Programming",
+    "skills": ["Java", "OOP", "Software Development"],
+    "color": "from-purple-500 to-pink-500",
+    "issuerLogo": "☕",
+    "credentialUrl": "#",
+    "description": "Object-oriented programming fundamentals and Java development best practices."
+  },
+  {
+    "id": 7,
+    "title": "Introduction to Java",
+    "issuer": "Sololearn",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.jpg",
+    "category": "Programming",
+    "skills": ["Java", "OOP", "Software Development"],
+    "color": "from-purple-500 to-pink-500",
+    "issuerLogo": "☕",
+    "credentialUrl": "#",
+    "description": "Object-oriented programming fundamentals and Java development best practices."
+  }
+]
