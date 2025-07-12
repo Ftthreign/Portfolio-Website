@@ -1,4 +1,5 @@
 const currentPage = window.location.pathname;
+console.log(currentPage);
 const isHomePage = currentPage.endsWith("index.html") || currentPage === "/";
 const navItems = [
   {
@@ -17,12 +18,12 @@ const navItems = [
     icon: "bx-code-alt",
   },
   { name: "Projects", href: "#project", icon: "bx-briefcase" },
-  { name: "Certificates", href: "certificates.html", icon: "bx-medal" },
   {
     name: "Contact",
     href: isHomePage ? "#contact" : "index.html#contact",
     icon: "bx-mail-send",
   },
+  { name: "Portfolio", href: "certificates.html", icon: "bx-medal" },
 ];
 
 const desktopNav = document.getElementById("desktop-nav");
@@ -32,7 +33,7 @@ let activeSection = getActiveSection();
 function getActiveSection() {
   const path = window.location.pathname;
 
-  if (path.endsWith("certificates.html")) return "certificates";
+  if (path.endsWith("certificates.html")) return "portfolio";
 
   if (window.location.hash) return window.location.hash.replace("#", "");
 
@@ -42,20 +43,17 @@ function getActiveSection() {
 function generateNavItems(target, isMobile = false) {
   navItems.forEach((item) => {
     if (item.children) {
-      // ⬇️ Dropdown wrapper
       const wrapper = document.createElement(isMobile ? "li" : "div");
       wrapper.className = isMobile
         ? "space-y-1"
         : "relative group dropdown inline-block";
 
-      // ⬇️ Parent item (label)
       const parent = document.createElement("a");
       parent.href = "#";
       parent.className =
         "group flex items-center gap-2 px-4 py-2 rounded-full font-medium transition-all duration-300 text-slate-700 dark:text-slate-300 hover:text-purple-600 dark:hover:text-purple-400";
       parent.innerHTML = `<i class="bx ${item.icon}"></i><span>${item.name}</span>`;
 
-      // ⬇️ Dropdown menu
       const dropdown = document.createElement(isMobile ? "ul" : "div");
       dropdown.className = isMobile
         ? "pl-6 space-y-1"
@@ -88,7 +86,6 @@ function generateNavItems(target, isMobile = false) {
       wrapper.appendChild(dropdown);
       target.appendChild(wrapper);
     } else {
-      // ⬇️ Normal item (tanpa children)
       const a = document.createElement("a");
       a.href = item.href;
       a.innerHTML = `<i class="bx ${item.icon} w-4 h-4"></i><span>${item.name}</span>`;
@@ -139,7 +136,6 @@ function updateNav() {
   generateNavItems(mobileNav, true);
 }
 
-// Header scroll effect
 const header = document.getElementById("navbar-header");
 window.addEventListener("scroll", () => {
   if (window.scrollY > 50) {
@@ -200,13 +196,13 @@ function closeMenu() {
 
 updateNav();
 
-// Progress bar setup
-const scrollProgressBar = document.getElementById("scroll-progress");
-
 window.addEventListener("scroll", () => {
+  const scrollProgressBar = document.getElementById("scroll-progress");
   const scrollTop = window.scrollY;
   const docHeight = document.body.scrollHeight - window.innerHeight;
   const scrollPercent = (scrollTop / docHeight) * 100;
+
+  if (!scrollProgressBar) return;
 
   scrollProgressBar.style.transform = `scaleX(${scrollPercent / 100})`;
 });

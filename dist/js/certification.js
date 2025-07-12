@@ -3,8 +3,6 @@
   let activeCategory = "All";
   let showAll = false;
 
-  const gridContainer = document.getElementById("certificates-grid");
-
   function renderFilters(categories) {
     const container = document.getElementById("category-filters");
     container.innerHTML = "";
@@ -37,6 +35,9 @@
   }
 
   function renderGrid() {
+    const gridContainer = document.getElementById("certificates-grid");
+    if (!gridContainer) return;
+
     gridContainer.innerHTML = "";
 
     const filtered =
@@ -59,26 +60,23 @@
         </div>
         <div class="p-6">
           <h3 class="text-xl font-bold text-slate-800 mb-1">${cert.title}</h3>
-          <div class="flex items-center gap-2 text-slate-600  mb-2">
+          <div class="flex items-center gap-2 text-slate-600 mb-2">
             <span class="text-lg">${cert.issuerLogo}</span>
             <span class="font-medium">${cert.issuer}</span>
           </div>
-          <p class="text-slate-600  text-sm leading-relaxed mb-4">${
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">${
             cert.description
           }</p>
           <div class="flex flex-wrap gap-2 mb-4">
-          ${cert.skills
-            .map(
-              (skill) => `
-               <span
-                  class="inline-block text-xs font-medium px-3 py-1 rounded-full bg-slate-100 text-slate-700 dark:bg-slate-700 dark:text-slate-100 shadow hover:shadow-md hover:scale-105 transition-transform duration-300 ease-in-out"
-                >
-                  ${skill}
-                </span>`
-            )
-            .join("")}
-        </div>
-
+            ${cert.skills
+              .map(
+                (skill) => `
+              <span class="inline-block text-xs font-medium px-3 py-1 rounded-full bg-slate-100 text-slate-700 dark:bg-slate-700 dark:text-slate-100 shadow hover:shadow-md hover:scale-105 transition-transform duration-300 ease-in-out">
+                ${skill}
+              </span>`
+              )
+              .join("")}
+          </div>
         </div>
       `;
 
@@ -99,8 +97,53 @@
     loadMoreBtn.textContent = showAll ? "Load Few" : "Load More";
   }
 
+  function setupScrollProgress() {
+    const progressBar = document.getElementById("progressBar");
+    const progressPercentage = document.getElementById("progressPercentage");
+
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.body.scrollHeight - window.innerHeight;
+      const scrollPercent = Math.min((scrollTop / docHeight) * 100, 100);
+      if (progressBar) progressBar.style.width = `${scrollPercent}%`;
+      if (progressPercentage)
+        progressPercentage.textContent = `${Math.round(scrollPercent)}%`;
+    });
+  }
+
+  function setupScrollSpy() {
+    const sections = document.querySelectorAll("section[id]");
+    const navLinks = document.querySelectorAll("aside ul li a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach((section) => {
+        const sectionTop = section.offsetTop - 100;
+        const sectionHeight = section.offsetHeight;
+        if (
+          pageYOffset >= sectionTop &&
+          pageYOffset < sectionTop + sectionHeight
+        ) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach((link) => {
+        const href = link.getAttribute("href");
+        link.classList.remove("text-orange-600", "font-semibold");
+
+        if (href === `#${current}`) {
+          link.classList.add("text-orange-600", "font-semibold");
+        }
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
-    fetch("/dist/data/certificate.json")
+    setupScrollProgress();
+    setupScrollSpy();
+
+    fetch("/dist/data/certificates.json")
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
         return res.json();

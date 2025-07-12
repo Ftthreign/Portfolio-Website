@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "type": "education",
+    "title": "Informatics Engineering",
+    "company": "University of Lampung",
+    "location": "Lampung, Indonesia",
+    "period": "2022 - Present",
+    "duration": "3+ years",
+    "status": "Current",
+    "description": "Pursuing Bachelor's degree in Informatics Engineering with focus on software development, algorithms, and modern web technologies.",
+    "achievements": [
+      "Maintained GPA above 3.5",
+      "Active in programming competitions",
+      "Led multiple group projects",
+      "Specialized in web development"
+    ],
+    "skills": [
+      "Data Structures",
+      "Algorithms",
+      "Software Engineering",
+      "Database Systems"
+    ],
+    "color": "from-blue-500 to-cyan-500",
+    "bgColor": "from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20",
+    "website": "https://www.unila.ac.id/",
+    "logo": "🎓"
+  },
+  {
+    "id": 2,
+    "type": "work",
+    "title": "Frontend Developer",
+    "company": "Freelance Projects",
+    "location": "Remote",
+    "period": "2023 - Present",
+    "duration": "1+ years",
+    "status": "Current",
+    "description": "Developing modern web applications for various clients using React, TypeScript, and modern CSS frameworks.",
+    "achievements": [
+      "Completed 15+ client projects",
+      "Achieved 100% client satisfaction rate",
+      "Specialized in responsive design",
+      "Built e-commerce platforms"
+    ],
+    "skills": ["React", "TypeScript", "Tailwind CSS", "Next.js"],
+    "color": "from-green-500 to-emerald-500",
+    "bgColor": "from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20",
+    "logo": "💻"
+  },
+  {
+    "id": 3,
+    "type": "work",
+    "title": "Web Development Intern",
+    "company": "Tech Startup",
+    "location": "Lampung, Indonesia",
+    "period": "Jun 2023 - Aug 2023",
+    "duration": "3 months",
+    "status": "Completed",
+    "description": "Gained hands-on experience in full-stack development, working on real-world projects and collaborating with senior developers.",
+    "achievements": [
+      "Contributed to 3 major projects",
+      "Improved application performance by 30%",
+      "Learned agile development practices",
+      "Mentored by senior developers"
+    ],
+    "skills": ["JavaScript", "Node.js", "MongoDB", "Git"],
+    "color": "from-purple-500 to-pink-500",
+    "bgColor": "from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20",
+    "logo": "🚀"
+  },
+  {
+    "id": 4,
+    "type": "education",
+    "title": "High School Diploma",
+    "company": "SMA Negeri 1 Bandar Lampung",
+    "location": "Lampung, Indonesia",
+    "period": "2019 - 2022",
+    "duration": "3 years",
+    "status": "Completed",
+    "description": "Completed high school education with focus on Mathematics and Natural Sciences, developing strong analytical and problem-solving skills.",
+    "achievements": [
+      "Graduated with honors",
+      "Mathematics competition winner",
+      "Science club president",
+      "Volunteer in community programs"
+    ],
+    "skills": ["Mathematics", "Physics", "Problem Solving", "Leadership"],
+    "color": "from-orange-500 to-red-500",
+    "bgColor": "from-orange-50 to-red-50 dark:from-orange-900/20 dark:to-red-900/20",
+    "logo": "🏫"
+  }
+]
