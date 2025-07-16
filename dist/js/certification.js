@@ -64,9 +64,6 @@
             <span class="text-lg">${cert.issuerLogo}</span>
             <span class="font-medium">${cert.issuer}</span>
           </div>
-          <p class="text-slate-600 text-sm leading-relaxed mb-4">${
-            cert.description
-          }</p>
           <div class="flex flex-wrap gap-2 mb-4">
             ${cert.skills
               .map(

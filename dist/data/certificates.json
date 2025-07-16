@@ -7,10 +7,7 @@
     "image": "/dist/img/certificate/certificate-1.webp",
     "category": "Web Development",
     "skills": ["HTML5", "CSS3", "Responsive Design"],
-    "color": "from-blue-500 to-cyan-500",
-    "issuerLogo": "🏕️",
-    "credentialUrl": "#",
-    "description": "Comprehensive certification covering modern responsive web design principles and best practices."
+    "issuerLogo": "🏕️"
   },
   {
     "id": 2,
@@ -20,10 +17,7 @@
     "image": "/dist/img/certificate/certificate-2.webp",
     "category": "Cloud Computing",
     "skills": ["AWS", "Cloud Architecture", "DevOps"],
-    "color": "from-orange-500 to-red-500",
-    "issuerLogo": "☁️",
-    "credentialUrl": "#",
-    "description": "Essential cloud computing concepts and AWS fundamentals for modern application deployment."
+    "issuerLogo": "☁️"
   },
   {
     "id": 3,
@@ -31,12 +25,9 @@
     "issuer": "Dicoding",
     "date": "2024",
     "image": "/dist/img/certificate/certificate-3.webp",
-    "category": "Programming",
+    "category": "Programming Language",
     "skills": ["JavaScript", "ES6+", "DOM Manipulation"],
-    "color": "from-yellow-500 to-orange-500",
-    "issuerLogo": "📚",
-    "credentialUrl": "#",
-    "description": "Core JavaScript programming concepts including modern ES6+ features and best practices."
+    "issuerLogo": "📚"
   },
   {
     "id": 4,
@@ -46,10 +37,7 @@
     "image": "/dist/img/certificate/certificate-4.webp",
     "category": "Analytics",
     "skills": ["Google Analytics", "Data Analysis", "Web Metrics"],
-    "color": "from-green-500 to-emerald-500",
-    "issuerLogo": "📊",
-    "credentialUrl": "#",
-    "description": "Advanced web analytics and data-driven decision making using Google Analytics platform."
+    "issuerLogo": "📊"
   },
   {
     "id": 5,
@@ -57,12 +45,9 @@
     "issuer": "Sololearn",
     "date": "2024",
     "image": "/dist/img/certificate/certificate-5.webp",
-    "category": "Programming",
+    "category": "Programming Language",
     "skills": ["Java", "OOP", "Software Development"],
-    "color": "from-purple-500 to-pink-500",
-    "issuerLogo": "☕",
-    "credentialUrl": "#",
-    "description": "Object-oriented programming fundamentals and Java development best practices."
+    "issuerLogo": "☕"
   },
   {
     "id": 6,
@@ -72,10 +57,7 @@
     "image": "/dist/img/certificate/certificate-5.webp",
     "category": "Programming",
     "skills": ["Java", "OOP", "Software Development"],
-    "color": "from-purple-500 to-pink-500",
-    "issuerLogo": "☕",
-    "credentialUrl": "#",
-    "description": "Object-oriented programming fundamentals and Java development best practices."
+    "issuerLogo": "☕"
   },
   {
     "id": 7,
@@ -83,11 +65,59 @@
     "issuer": "Sololearn",
     "date": "2024",
     "image": "/dist/img/certificate/certificate-5.webp",
-    "category": "Programming",
+    "category": "Programming Language",
     "skills": ["Java", "OOP", "Software Development"],
-    "color": "from-purple-500 to-pink-500",
-    "issuerLogo": "☕",
-    "credentialUrl": "#",
-    "description": "Object-oriented programming fundamentals and Java development best practices."
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 8,
+    "title": "Belajar Fundamental Back-End dengan Javascript",
+    "issuer": "Dicoding",
+    "date": "2025",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Web Development",
+    "skills": [
+      "JavaScript",
+      "Hapi.js",
+      "Redis",
+      "RabbitMQ",
+      "Backend Development"
+    ],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 9,
+    "title": "Belajar Fundamental Aplikasi Web dengan React",
+    "issuer": "Dicoding",
+    "date": "2025",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Web Development",
+    "skills": ["JavaScript", "React.js", "Frontend Development", "Redux"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 10,
+    "title": "Belajar Back-end Pemula dengan Javascript",
+    "issuer": "Dicoding",
+    "date": "2025",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Web Development",
+    "skills": ["JavaScript", "Hapi.js", "Backend Development"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 11,
+    "title": "Belajar Membuat Aplikasi Web dengan React",
+    "issuer": "Dicoding",
+    "date": "2025",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Web Development",
+    "skills": [
+      "JavaScript",
+      "React.js",
+      "Single Page Application",
+      "Frontend Development"
+    ],
+    "issuerLogo": "☕"
   }
 ]
