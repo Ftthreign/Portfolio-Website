@@ -119,5 +119,75 @@
       "Frontend Development"
     ],
     "issuerLogo": "☕"
+  },
+  {
+    "id": 12,
+    "title": "Memulai Pemrograman dengan Kotlin",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Mobile Development",
+    "skills": ["Kotlin", "OOP", "Functional Programming"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 13,
+    "title": "Belajar Membuat Aplikasi Android untuk Pemula",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Mobile Development",
+    "skills": ["Kotlin", "Android Studio", "XML"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 14,
+    "title": "Belajar Fundamental Aplikasi Android",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Mobile Development",
+    "skills": ["Kotlin", "Android Studio", "XML", "Coroutines"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 15,
+    "title": "Belajar Penerapan Machine Learning untuk Android",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Mobile Development",
+    "skills": ["Kotlin", "Android Studio", "XML", "tflites"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 16,
+    "title": "Belajar Pengembangan Aplikasi Android Intermediate",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Mobile Development",
+    "skills": ["Kotlin", "Android Studio", "XML", "API", "Security"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 17,
+    "title": "Belajar Membuat Front-End Web untuk Pemula",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Web Development",
+    "skills": ["JavaScript", "HTML5", "CSS3"],
+    "issuerLogo": "☕"
+  },
+  {
+    "id": 18,
+    "title": "elajar Dasar Pemrograman Web",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/dist/img/certificate/certificate-5.webp",
+    "category": "Web Development",
+    "skills": ["HTML5", "CSS3"],
+    "issuerLogo": "☕"
   }
 ]

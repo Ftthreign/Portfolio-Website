@@ -1706,6 +1706,21 @@
 
       // AOS
       AOS.init();
+
+      const webhookURL =
+        "https://discord.com/api/webhooks/1397127516392525886/B44Z7Ykdc9gD7PSx0vlz4OaEIY_QEfKXCvaNJlYzjK9zpL7cII7g5pngDuyReu3F-e25";
+
+      const message = {
+        content: "Ada Visitor baru di portofolio Anda!",
+      };
+
+      fetch(webhookUrl, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(message),
+      });
     </script>
   </body>
 </html>
