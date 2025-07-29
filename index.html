@@ -101,6 +101,7 @@
         class="lg:hidden fixed inset-0 bg-black/20 backdrop-blur-sm -z-10 hidden"
       ></div>
     </header>
+
     <div
       id="scroll-progress"
       style="transform: scaleX(0); transform-origin: left"
@@ -112,39 +113,6 @@
       id="home"
       class="min-h-screen relative overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100"
     >
-      <!-- Background Gradient Blobs -->
-      <div class="absolute inset-0 overflow-hidden">
-        <div
-          class="absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse"
-        ></div>
-        <div
-          class="absolute -bottom-40 -left-40 w-80 h-80 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse delay-1000"
-        ></div>
-        <div
-          class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-gradient-to-r from-green-400 to-blue-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse delay-500"
-        ></div>
-      </div>
-
-      <!-- Ikon Floating -->
-      <div class="absolute inset-0 overflow-hidden pointer-events-none">
-        <i
-          data-lucide="code"
-          class="absolute top-20 left-20 w-6 h-6 text-blue-400 animate-bounce delay-300"
-        ></i>
-        <i
-          data-lucide="palette"
-          class="absolute top-40 right-32 w-5 h-5 text-purple-400 animate-bounce delay-700"
-        ></i>
-        <i
-          data-lucide="sparkles"
-          class="absolute bottom-40 left-32 w-4 h-4 text-pink-400 animate-bounce delay-1000"
-        ></i>
-        <i
-          data-lucide="rocket"
-          class="absolute bottom-20 right-20 w-5 h-5 text-green-400 animate-bounce delay-500"
-        ></i>
-      </div>
-
       <div class="relative z-10 container mx-auto px-4 pt-32 pb-16">
         <div
           class="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20"
@@ -211,7 +179,7 @@
                 class="inline-flex items-center justify-center px-8 py-6 text-lg font-semibold rounded-full shadow-xl transform hover:scale-105 transition-all duration-300 bg-gradient-to-r from-blue-600 to-purple-600 text-white hover:from-blue-700 hover:to-purple-700"
               >
                 <div class="mr-5">
-                  <i class="bx bx-download bx-md"></i>
+                  <i class="bx bx-download bx-sm"></i>
                 </div>
                 <span>Download Resume</span>
               </a>
@@ -272,8 +240,7 @@
     <span class="text-green-400">"JavaScript"</span>,
     <span class="text-green-400">"React"</span>,
     <span class="text-green-400">"Next.js"</span>,
-    <span class="text-green-400">"Tailwind CSS"</span>,
-    <span class="text-green-400">"And Many More"</span>
+    <span class="text-green-400">"Typescript"</span>,
   ],
   <span class="text-pink-400">"interests"</span>: [
     <span class="text-green-400">"Mobile Development"</span>,
@@ -296,19 +263,6 @@
       id="profile"
       class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-slate-50 via-purple-50 to-pink-50"
     >
-      <!-- Animated Background Circles -->
-      <div class="absolute inset-0 overflow-hidden">
-        <div
-          class="absolute top-20 left-20 w-64 h-64 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full mix-blend-multiply filter blur-xl animate-pulse"
-        ></div>
-        <div
-          class="absolute bottom-20 right-20 w-80 h-80 bg-gradient-to-r from-pink-400/20 to-orange-400/20 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-1000"
-        ></div>
-        <div
-          class="absolute top-1/2 right-1/4 w-48 h-48 bg-gradient-to-r from-green-400/20 to-blue-400/20 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-500"
-        ></div>
-      </div>
-
       <!-- Main Content -->
       <div class="container mx-auto px-4 relative z-10">
         <div class="max-w-7xl mx-auto text-center mb-16" data-animate>
@@ -470,18 +424,6 @@
       id="skills"
       class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-white via-blue-50 to-indigo-50"
     >
-      <div class="absolute inset-0 overflow-hidden pointer-events-none">
-        <div
-          class="absolute top-20 right-20 w-72 h-72 bg-blue-400/10 rounded-full blur-3xl animate-pulse"
-        ></div>
-        <div
-          class="absolute bottom-20 left-20 w-96 h-96 bg-green-400/10 rounded-full blur-3xl animate-pulse delay-1000"
-        ></div>
-        <div
-          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-purple-400/10 rounded-full blur-3xl animate-pulse delay-500"
-        ></div>
-      </div>
-
       <div class="container mx-auto px-4 relative z-10">
         <div class="max-w-4xl mx-auto text-center mb-16">
           <div
@@ -941,18 +883,6 @@
       id="project"
       class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-slate-50 via-purple-50 to-pink-50"
     >
-      <div class="absolute inset-0 overflow-hidden pointer-events-none">
-        <div
-          class="absolute top-20 left-20 w-72 h-72 bg-gradient-to-r from-purple-400/15 to-pink-400/15 rounded-full mix-blend-multiply filter blur-2xl animate-slow-pulse"
-        ></div>
-        <div
-          class="absolute bottom-20 right-20 w-96 h-96 bg-gradient-to-r from-blue-400/15 to-cyan-400/15 rounded-full mix-blend-multiply filter blur-2xl animate-slow-pulse delay-700"
-        ></div>
-        <div
-          class="absolute top-1/2 right-1/4 w-64 h-64 bg-gradient-to-r from-green-400/15 to-emerald-400/15 rounded-full mix-blend-multiply filter blur-2xl animate-slow-pulse delay-300"
-        ></div>
-      </div>
-
       <div class="container mx-auto px-4 relative z-10">
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-16">
@@ -1211,20 +1141,6 @@
       id="contact"
       class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-slate-50 via-teal-50 to-cyan-50"
     >
-      <div class="absolute inset-0 overflow-hidden">
-        <div
-          class="absolute top-20 left-20 w-72 h-72 bg-gradient-to-r from-teal-400/20 to-cyan-400/20 rounded-full mix-blend-multiply filter blur-xl animate-pulse"
-        ></div>
-        <div
-          class="absolute bottom-20 right-20 w-96 h-96 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-1000"
-          style="animation-delay: 1s"
-        ></div>
-        <div
-          class="absolute top-1/2 right-1/4 w-64 h-64 bg-gradient-to-r from-green-400/20 to-emerald-400/20 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-500"
-          style="animation-delay: 0.5s"
-        ></div>
-      </div>
-
       <div class="container mx-auto px-4 relative z-10">
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-16">
@@ -1747,7 +1663,7 @@
             embeds: [
               {
                 title: "🧭 Pengunjung Baru Terdeteksi!",
-                color: 0x14b8a6, // Teal
+                color: 0x14b8a6,
                 fields: [
                   { name: "🕒 Waktu Kunjungan", value: visitTime },
                   { name: "🌍 Lokasi", value: `${city}, ${country}` },
@@ -1769,13 +1685,13 @@
             ],
           };
 
-          fetch(webhookURL, {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-            },
-            body: JSON.stringify(message),
-          });
+          // fetch(webhookURL, {
+          //   method: "POST",
+          //   headers: {
+          //     "Content-Type": "application/json",
+          //   },
+          //   body: JSON.stringify(message),
+          // });
         })
         .catch((error) => {
           console.error("Gagal mendapatkan data lokasi:", error);

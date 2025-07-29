@@ -11,7 +11,6 @@ let isSubmitting = false;
 let isSubmitted = false;
 
 const handleInputChange = (event) => {
-  // Update the 'value' attribute to reflect changes for persistent state
   if (event.target.id === "name") {
     nameInput.value = event.target.value;
   } else if (event.target.id === "email") {
@@ -22,7 +21,7 @@ const handleInputChange = (event) => {
 };
 
 const handleQuickMessage = (message) => {
-  messageTextarea.value = message; // Set the textarea value directly
+  messageTextarea.value = message;
 };
 
 const handleSubmit = async (event) => {
@@ -33,7 +32,6 @@ const handleSubmit = async (event) => {
   submitButton.disabled = true;
   submitButton.innerHTML = `<div class="flex items-center gap-2"><div class="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>Sending...</div>`;
 
-  // Simulate form submission
   await new Promise((resolve) => setTimeout(resolve, 2000));
 
   isSubmitted = true;
@@ -42,7 +40,6 @@ const handleSubmit = async (event) => {
   contactFormContent.classList.add("hidden");
   successMessageContent.classList.remove("hidden");
 
-  // Reset form after 3 seconds
   setTimeout(() => {
     isSubmitted = false;
     nameInput.value = "";
@@ -55,14 +52,7 @@ const handleSubmit = async (event) => {
   }, 3000);
 };
 
-// Add event listeners
 nameInput.addEventListener("input", handleInputChange);
 emailInput.addEventListener("input", handleInputChange);
 messageTextarea.addEventListener("input", handleInputChange);
 contactForm.addEventListener("submit", handleSubmit);
-
-quickMessageButtons.addEventListener("click", (event) => {
-  if (event.target.classList.contains("quick-message-btn")) {
-    handleQuickMessage(event.target.textContent.trim());
-  }
-});

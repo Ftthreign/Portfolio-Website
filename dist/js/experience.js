@@ -37,7 +37,7 @@ function getStatusConfig(status) {
 }
 
 function createExperienceCard(experience) {
-  const statusConfig = getStatusConfig(experience.status);
+  // const statusConfig = getStatusConfig(experience.status);
   const isSelected = selectedExperience === experience.id;
 
   return `
@@ -85,17 +85,7 @@ function createExperienceCard(experience) {
                                 </div>
                             </div>
 
-                            <div class="flex flex-col items-end gap-2">
-                                <span class="${statusConfig.bgColor} ${
-    statusConfig.textColor
-  } border-0 font-semibold px-3 py-1 rounded-full text-sm">
-                                    <div class="inline-block w-2 h-2 ${
-                                      statusConfig.color
-                                    } rounded-full mr-2 ${
-    statusConfig.pulse ? "animate-pulse" : ""
-  }"></div>
-                                    ${experience.status}
-                                </span>
+                            <div class="flex flex-col items-end gap-2">                              
                                 <svg class="chevron-icon w-5 h-5 text-slate-400 transition-transform duration-300 ${
                                   isSelected ? "rotated" : ""
                                 }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
