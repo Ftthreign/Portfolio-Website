@@ -10,7 +10,6 @@
     "description": "Pursuing Bachelor's degree in Informatics Engineering with focus on software development, algorithms, and modern web technologies.",
     "achievements": [
       "Maintained GPA above 3.5",
-      "Active in programming competitions",
       "Led multiple group projects",
       "Specialized in web development"
     ],
@@ -22,67 +21,123 @@
     ],
     "color": "from-blue-500 to-cyan-500",
     "bgColor": "from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20",
-    "website": "https://www.unila.ac.id/",
-    "logo": "🎓"
+    "logo": "dist/img/company-logo/unila.png"
   },
   {
     "id": 2,
     "type": "work",
-    "title": "Frontend Developer",
-    "company": "Freelance Projects",
-    "location": "Remote",
-    "period": "2023 - Present",
-    "duration": "1+ years",
-    "description": "Developing modern web applications for various clients using React, TypeScript, and modern CSS frameworks.",
-    "achievements": [
-      "Completed 15+ client projects",
-      "Achieved 100% client satisfaction rate",
-      "Specialized in responsive design",
-      "Built e-commerce platforms"
+    "title": "Computer Engineering Lab Assistant",
+    "company": "",
+    "location": "",
+    "period": "August 2024 - Present",
+    "duration": "1 year",
+    "description": "Guided students in Data Structures, Algorithms, Operating Systems, and Software Engineering courses. Provided direction in preparing practicum reports and programming exercises. Ensured smooth laboratory operations and supported students' understanding of programming technology.",
+    "achievements": [],
+    "skills": [
+      "Data Structures",
+      "Algorithms",
+      "Operating Systems",
+      "Software Engineering",
+      "Programming"
     ],
-    "skills": ["React", "TypeScript", "Tailwind CSS", "Next.js"],
-    "color": "from-green-500 to-emerald-500",
-    "bgColor": "from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20",
-    "logo": "💻"
+    "color": "from-purple-500 to-pink-500",
+    "bgColor": "from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20",
+    "logo": "dist/img/company-logo/labkom.png"
   },
   {
     "id": 3,
     "type": "work",
-    "title": "Web Development Intern",
-    "company": "Tech Startup",
-    "location": "Lampung, Indonesia",
-    "period": "Jun 2023 - Aug 2023",
-    "duration": "3 months",
-    "description": "Gained hands-on experience in full-stack development, working on real-world projects and collaborating with senior developers.",
-    "achievements": [
-      "Contributed to 3 major projects",
-      "Improved application performance by 30%",
-      "Learned agile development practices",
-      "Mentored by senior developers"
+    "title": "Mobile Development Path MSIB Batch 7",
+    "company": "Bangkit Academy",
+    "location": "",
+    "period": "September 2024 - Jan 2025",
+    "duration": "5 months",
+    "description": "Mastered Kotlin, Android Jetpack, and best practices in modern Android development. Collaborated in agile teams for real capstone projects related to Android route optimization. Implemented CI/CD pipelines for continuous integration and deployment. Participated in a mentorship program with professionals in Android, Cloud, and AI.",
+    "achievements": [],
+    "skills": [
+      "Kotlin",
+      "Android Jetpack",
+      "Agile",
+      "CI/CD",
+      "Android Development",
+      "Cloud",
+      "AI"
     ],
-    "skills": ["JavaScript", "Node.js", "MongoDB", "Git"],
-    "color": "from-purple-500 to-pink-500",
-    "bgColor": "from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20",
-    "logo": "🚀"
+    "color": "from-green-500 to-emerald-500",
+    "bgColor": "from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20",
+    "logo": "dist/img/company-logo/bangkit.png"
   },
   {
     "id": 4,
+    "type": "work",
+    "title": "Freelance Web Developer",
+    "company": "",
+    "location": "",
+    "period": "January 2025 - Present",
+    "duration": "7 months",
+    "description": "Developed news and journal publication websites using WordPress and Elementor. Conducted client meetings and usability testing to ensure user satisfaction and functionality. Created web applications for clients using Laravel.",
+    "achievements": [],
+    "skills": [
+      "WordPress",
+      "Elementor",
+      "Laravel",
+      "Web Development",
+      "Client Management"
+    ],
+    "color": "from-blue-500 to-cyan-500",
+    "bgColor": "from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20",
+    "logo": "dist/img/svg/personal_icon.svg"
+  },
+  {
+    "id": 5,
+    "type": "work",
+    "title": "Frontend Developer Internship",
+    "company": "Braincore.id",
+    "location": "",
+    "period": "March 2025 - May 2024",
+    "duration": "3 months",
+    "description": "Developed TikTok analytics web applications using Next.js for marketing data visualization. Collaborated with the UI/UX team in designing user-friendly and intuitive interfaces. Contributed to front-end performance optimization in an agile development environment.",
+    "achievements": [],
+    "skills": [
+      "Next.js",
+      "UI/UX",
+      "Typescript",
+      "Frontend Development",
+      "Agile",
+      "Data Visualization"
+    ],
+    "color": "from-yellow-500 to-amber-500",
+    "bgColor": "from-yellow-50 to-amber-50 dark:from-yellow-900/20 dark:to-amber-900/20",
+    "logo": "dist/img/company-logo/braincore.jpg"
+  },
+  {
+    "id": 6,
+    "type": "work",
+    "title": "Full Stack Developer Intern",
+    "company": "Diskominfosatik Kab. Serang",
+    "location": "Serang, Banten",
+    "period": "June 2025 - Present",
+    "duration": "1 month",
+    "description": "Developed frontend interfaces for the JAWARI Dance promotion web application. Designed and built the application's database structure. Designed the backend architecture and implemented APIs to support system functionality.",
+    "achievements": [],
+    "skills": ["Full Stack Development", "Laravel", "Filament", "Livewire"],
+    "color": "from-red-500 to-orange-500",
+    "bgColor": "from-red-50 to-orange-50 dark:from-red-900/20 dark:to-orange-900/20",
+    "logo": "dist/img/company-logo/diskominfosatik.png"
+  },
+  {
+    "id": 7,
     "type": "education",
     "title": "High School Diploma",
-    "company": "SMA Negeri 1 Bandar Lampung",
-    "location": "Lampung, Indonesia",
+    "company": "SMAN 1 KOTAAGUNG",
+    "location": "Kec.Kotaagung, Kab.Tanggamus, Prov.Lampung, Indonesia",
     "period": "2019 - 2022",
     "duration": "3 years",
     "description": "Completed high school education with focus on Mathematics and Natural Sciences, developing strong analytical and problem-solving skills.",
-    "achievements": [
-      "Graduated with honors",
-      "Mathematics competition winner",
-      "Science club president",
-      "Volunteer in community programs"
-    ],
+    "achievements": [],
     "skills": ["Mathematics", "Physics", "Problem Solving", "Leadership"],
     "color": "from-orange-500 to-red-500",
     "bgColor": "from-orange-50 to-red-50 dark:from-orange-900/20 dark:to-red-900/20",
-    "logo": "🏫"
+    "logo": "dist/img/company-logo/sman1ktg.jpg"
   }
 ]
