@@ -17,7 +17,11 @@ const navItems = [
     href: isHomePage ? "#skills" : "index.html#skills",
     icon: "bx-code-alt",
   },
-  { name: "Projects", href: "#project", icon: "bx-briefcase" },
+  {
+    name: "Project",
+    href: isHomePage ? "#project" : "index.html#project",
+    icon: "bx-briefcase",
+  },
   {
     name: "Contact",
     href: isHomePage ? "#contact" : "index.html#contact",

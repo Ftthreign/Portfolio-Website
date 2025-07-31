@@ -19,15 +19,13 @@
       "Software Engineering",
       "Database Systems"
     ],
-    "color": "from-blue-500 to-cyan-500",
-    "bgColor": "from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20",
-    "logo": "dist/img/company-logo/unila.png"
+    "logo": "dist/img/company-logo/unila.webp"
   },
   {
     "id": 2,
     "type": "work",
     "title": "Computer Engineering Lab Assistant",
-    "company": "",
+    "company": "Computer Engineering Lab Electrical Engineering University of Lampung",
     "location": "",
     "period": "August 2024 - Present",
     "duration": "1 year",
@@ -40,13 +38,11 @@
       "Software Engineering",
       "Programming"
     ],
-    "color": "from-purple-500 to-pink-500",
-    "bgColor": "from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20",
-    "logo": "dist/img/company-logo/labkom.png"
+    "logo": "dist/img/company-logo/labkom.webp"
   },
   {
     "id": 3,
-    "type": "work",
+    "type": "education",
     "title": "Mobile Development Path MSIB Batch 7",
     "company": "Bangkit Academy",
     "location": "",
@@ -63,15 +59,13 @@
       "Cloud",
       "AI"
     ],
-    "color": "from-green-500 to-emerald-500",
-    "bgColor": "from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20",
-    "logo": "dist/img/company-logo/bangkit.png"
+    "logo": "dist/img/company-logo/bangkit.webp"
   },
   {
     "id": 4,
     "type": "work",
     "title": "Freelance Web Developer",
-    "company": "",
+    "company": "Remote From Home",
     "location": "",
     "period": "January 2025 - Present",
     "duration": "7 months",
@@ -84,8 +78,6 @@
       "Web Development",
       "Client Management"
     ],
-    "color": "from-blue-500 to-cyan-500",
-    "bgColor": "from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20",
     "logo": "dist/img/svg/personal_icon.svg"
   },
   {
@@ -106,9 +98,7 @@
       "Agile",
       "Data Visualization"
     ],
-    "color": "from-yellow-500 to-amber-500",
-    "bgColor": "from-yellow-50 to-amber-50 dark:from-yellow-900/20 dark:to-amber-900/20",
-    "logo": "dist/img/company-logo/braincore.jpg"
+    "logo": "dist/img/company-logo/braincore.webp"
   },
   {
     "id": 6,
@@ -123,7 +113,7 @@
     "skills": ["Full Stack Development", "Laravel", "Filament", "Livewire"],
     "color": "from-red-500 to-orange-500",
     "bgColor": "from-red-50 to-orange-50 dark:from-red-900/20 dark:to-orange-900/20",
-    "logo": "dist/img/company-logo/diskominfosatik.png"
+    "logo": "dist/img/company-logo/diskominfosatik.webp"
   },
   {
     "id": 7,
@@ -136,8 +126,6 @@
     "description": "Completed high school education with focus on Mathematics and Natural Sciences, developing strong analytical and problem-solving skills.",
     "achievements": [],
     "skills": ["Mathematics", "Physics", "Problem Solving", "Leadership"],
-    "color": "from-orange-500 to-red-500",
-    "bgColor": "from-orange-50 to-red-50 dark:from-orange-900/20 dark:to-red-900/20",
-    "logo": "dist/img/company-logo/sman1ktg.jpg"
+    "logo": "dist/img/company-logo/sman1ktg.webp"
   }
 ]

@@ -13,7 +13,7 @@ fetch("dist/data/experiences.json")
 function createExperienceCard(experience) {
   const isSelected = selectedExperience === experience.id;
   const cardHeaderComponent = `<div class="flex items-center gap-4">
-                                <div class="w-16 h-16 bg-gradient-to-r ${experience.color} rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                                <div class="w-16 h-16 bg-blue-400 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                                     <img src=${experience.logo} alt="${experience.title} logo" class="w-8 h-8 object-cover ">
                                 </div>
                                 <div>
@@ -22,7 +22,7 @@ function createExperienceCard(experience) {
                                     </h3>
                                     <div class="flex items-center gap-2 text-slate-600 ">
                                         <i class='bx bxs-business'></i>
-                                        <span class="font-semibold">${experience.company}</span>
+                                        <span class="font-semibold text-xs">${experience.company}</span>
                                     </div>
                                 </div>
                             </div>`;
@@ -102,7 +102,7 @@ function createExperienceCard(experience) {
                                         ${experience.skills
                                           .map(
                                             (skill) => `
-                                            <span class="bg-gradient-to-r ${experience.color} text-white border-0 shadow-sm px-3 py-1 rounded-full text-sm">
+                                            <span class="bg-indigo-500 text-white border-0 shadow-sm px-3 py-1 rounded-full text-sm">
                                                 ${skill}
                                             </span>
                                         `
