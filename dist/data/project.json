@@ -1,5 +1,26 @@
 [
   {
-    "id": 1
+    "id": 1,
+    "title": "Comic Workspace",
+    "description": "A platform to display a list of recommended comics for reading, designed with an intuitive user interface.",
+    "category": "Web Development",
+    "image": "./dist/img/project/project1.png",
+    "link": null
+  },
+  {
+    "id": 2,
+    "title": "Image Processing",
+    "description": "An application for various image processing tasks, including filters, edge detection, and visual enhancements.",
+    "category": "Computer Vision",
+    "image": "./dist/img/project/image_processing.webp",
+    "link": "https://github.com/Ftthreign/image-processing-python"
+  },
+  {
+    "id": 3,
+    "title": "MateCritics - Film",
+    "description": "An Anime/Movie search and rating application built with React and TypeScript, allowing ratings without requiring login or session.",
+    "category": "React, Typescript",
+    "image": "./dist/img/project/matecritics.webp",
+    "link": "https://matecritic-film.vercel.app/"
   }
 ]

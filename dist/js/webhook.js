@@ -60,13 +60,13 @@ fetch("https://ipapi.co/json/")
       ],
     };
 
-    fetch(webhookURL, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(message),
-    });
+    // fetch(webhookURL, {
+    //   method: "POST",
+    //   headers: {
+    //     "Content-Type": "application/json",
+    //   },
+    //   body: JSON.stringify(message),
+    // });
   })
   .catch((error) => {
     console.error("Gagal mendapatkan data lokasi:", error);
