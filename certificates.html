@@ -1,481 +1,171 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
   <head>
+    <script>
+      (function() {
+        const theme = localStorage.getItem("theme") || "dark";
+        if (theme === "light") {
+          document.documentElement.classList.add("light");
+        } else {
+          document.documentElement.classList.remove("light");
+        }
+      })();
+    </script>
+    <title>Certificates & Experiences | Fadhil Abdul Fattah</title>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | Fadhil Abdul Fattah</title>
+    <meta
+      name="description"
+      content="Fadhil Abdul Fattah Achievements & Experiences portal. Verified accomplishments in Cloud Computing, Web & Mobile Engineering, and core IT systems."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,900;1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="dist/output.css" />
     <link rel="icon" href="dist/img/svg/personal_icon.svg" />
-    <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
-    />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
   </head>
-  <body class="font-poppins">
-    <!-- Navbar Section -->
-    <header
-      id="navbar-header"
-      class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/30 backdrop-blur-xl"
-    >
-      <div class="container mx-auto px-4">
-        <div class="flex items-center justify-between h-16 lg:h-20">
-          <a
-            href="#home"
-            class="group flex items-center gap-3 text-xl lg:text-2xl font-bold cursor-pointer"
-            onclick="scrollToSection(event, 'home')"
-          >
-            <div class="relative">
-              <div
-                class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110"
-              >
-                <img
-                  src="dist/img/svg/personal_icon.svg"
-                  alt="Ftthreign Icon"
-                  srcset=""
-                />
-              </div>
-              <div
-                class="absolute -inset-1 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl blur opacity-30 group-hover:opacity-50 transition-opacity duration-300"
-              ></div>
-            </div>
-            <span
-              class="bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 bg-clip-text text-transparent group-hover:from-purple-500 group-hover:via-pink-500 group-hover:to-orange-400 transition-all duration-300"
-            >
-              Personal Portfolio
-            </span>
-          </a>
+  <body class="bg-obsidian-bg font-sans text-slate-400 select-none antialiased dotted-grid">
+    
+    <!-- Navbar Section (Dynamically Injected) -->
+    <header id="header-injection-point"></header>
 
-          <!-- Desktop Navigation -->
-          <nav
-            class="hidden lg:flex items-center space-x-1"
-            id="desktop-nav"
-          ></nav>
-
-          <!-- Mobile Menu Button -->
-          <button
-            id="menu-toggle"
-            class="lg:hidden relative w-10 h-10 p-0"
-            aria-label="Toggle menu"
-          >
-            <div class="relative w-6 h-6">
-              <span
-                class="top-line absolute left-0 top-1 w-6 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full transition-all duration-300"
-              ></span>
-              <span
-                class="middle-line absolute left-0 top-3 w-6 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full transition-all duration-300"
-              ></span>
-              <span
-                class="bottom-line absolute left-0 top-5 w-6 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full transition-all duration-300"
-              ></span>
-            </div>
-          </button>
-        </div>
-
-        <!-- Mobile Navigation Menu -->
-        <div
-          id="mobile-menu"
-          class="lg:hidden overflow-hidden transition-all duration-300 max-h-0 opacity-0 pointer-events-none"
-        >
-          <nav class="py-4">
-            <div
-              class="bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-white/20 p-4 mx-2"
-            >
-              <ul class="space-y-2" id="mobile-nav"></ul>
-            </div>
-          </nav>
-        </div>
-      </div>
-
-      <!-- Mobile menu backdrop -->
-      <div
-        id="mobile-backdrop"
-        class="lg:hidden fixed inset-0 bg-black/20 backdrop-blur-sm -z-10 hidden"
-      ></div>
-    </header>
-
-    <section
-      id="certification"
-      class="py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-gray-50 via-slate-100 to-gray-200"
-    >
-      <div class="container mx-auto px-4 relative z-10 lg:pr-[300px]">
-        <!-- Header -->
-        <div class="max-w-7xl mx-auto text-center mb-16">
-          <div
-            class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-white/20 shadow-lg mb-6"
-          >
-            <div class="w-2 h-2 bg-orange-600 rounded-full animate-pulse"></div>
-            <span class="text-sm font-medium text-slate-600">Achievements</span>
-          </div>
-          <h2 class="text-4xl md:text-5xl font-bold mb-4">
-            <span
-              class="bg-gradient-to-r from-yellow-600 via-orange-600 to-red-600 bg-clip-text text-transparent"
-            >
-              Certifications & Awards
-            </span>
-          </h2>
-          <div
-            class="w-24 h-1 bg-gradient-to-r from-yellow-500 to-orange-500 rounded-full mx-auto mb-8"
-          ></div>
-          <p class="text-lg text-slate-600 max-w-2xl mx-auto">
-            Professional certifications and achievements that validate my
-            expertise in modern technologies.
-          </p>
-        </div>
-
-        <!-- Filters -->
-        <div
-          id="category-filters"
-          class="flex flex-wrap justify-center gap-3 mb-12"
-        ></div>
-
-        <!-- Certificate Cards -->
-        <div
-          id="certificates-grid"
-          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
-        ></div>
-
-        <div class="flex justify-center mt-8">
-          <button
-            id="load-more"
-            class="hidden bg-gradient-to-r from-yellow-500 to-orange-500 text-white px-6 py-2 rounded-full shadow hover:scale-105 transition-all duration-300"
-          >
-            Load More
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <aside
-      class="hidden lg:block fixed right-6 top-36 w-64 bg-white/90 border border-slate-200 rounded-xl shadow-lg p-6 z-30"
-    >
-      <h3 class="text-lg font-semibold text-slate-700 mb-4">On this page</h3>
-      <ul class="space-y-3 text-slate-600 text-sm leading-relaxed mb-4">
-        <li>
-          <a href="#certification" class="hover:text-orange-600 transition"
-            >Certifications</a
-          >
-        </li>
-        <li>
-          <a href="#experience" class="hover:text-orange-600 transition"
-            >Experience</a
-          >
-        </li>
-      </ul>
-
-      <!-- Progress Bar -->
-      <div id="progressSection" class="pt-4 border-t border-slate-200">
-        <div
-          class="flex items-center justify-between text-xs text-slate-500 mb-2"
-        >
-          <span>Content Progress</span>
-          <span id="progressPercentage">0%</span>
-        </div>
-        <div class="w-full bg-slate-200 rounded-full h-1">
-          <div
-            id="progressBar"
-            class="bg-gradient-to-r from-yellow-500 to-orange-500 h-1 rounded-full transition-all duration-300"
-            style="width: 0%"
-          ></div>
-        </div>
-      </div>
-    </aside>
-
-    <section
-      id="experience"
-      class="py-16 sm:py-20 lg:py-32 relative overflow-hidden bg-gradient-to-br from-gray-200 via-slate-300 to-gray-400"
-    >
-      <div class="absolute inset-0 overflow-hidden">
-        <div
-          class="absolute inset-0 bg-grid-slate-100/50"
-          style="
-            mask-image: linear-gradient(0deg, white, rgba(255, 255, 255, 0.6));
-          "
-        ></div>
-      </div>
-
-      <div class="container mx-auto px-4 sm:px-6 relative z-10 lg:pr-[300px]">
-        <div class="max-w-7xl mx-auto">
-          <!-- Header -->
-          <div class="text-center mb-12 sm:mb-16 px-2">
-            <div
-              class="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full border border-white/20 shadow mb-4 sm:mb-6"
-            >
-              <div class="w-2 h-2 bg-teal-600 rounded-full animate-pulse"></div>
-              <span class="text-sm font-medium text-slate-600">Experience</span>
-            </div>
-
-            <h2
-              class="text-3xl sm:text-4xl md:text-5xl font-black mb-3 sm:mb-4"
-            >
-              <span
-                class="bg-gradient-to-r from-gray-800 via-slate-700 to-indigo-700 bg-clip-text text-transparent"
-              >
-                My Experience
-              </span>
-            </h2>
-
-            <p
-              class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto leading-relaxed px-2 sm:px-0"
-            >
-              A journey through my professional growth, educational milestones,
-              and the experiences that shaped my expertise in modern web
-              development.
-            </p>
-          </div>
-
-          <!-- Category Buttons -->
-          <div class="flex justify-center mb-8 sm:mb-12 px-2">
-            <div
-              class="inline-flex bg-white/90 backdrop-blur-sm rounded-2xl p-1.5 border border-slate-200 shadow-lg overflow-x-auto sm:overflow-visible gap-2"
-            >
-              <button
-                class="category-btn whitespace-nowrap px-6 py-2.5 sm:px-8 sm:py-3 rounded-xl font-semibold transition-all duration-300 text-slate-600 hover:text-orange-600 hover:bg-slate-100"
-                data-category="work"
-              >
-                Work
-              </button>
-              <button
-                class="category-btn whitespace-nowrap px-6 py-2.5 sm:px-8 sm:py-3 rounded-xl font-semibold transition-all duration-300 text-slate-600 hover:text-orange-600 hover:bg-slate-100"
-                data-category="education"
-              >
-                Education
-              </button>
-            </div>
-          </div>
-
-          <!-- Experience Grid -->
-          <div
-            id="experience-grid"
-            class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 px-2 sm:px-0"
-          ></div>
-        </div>
-      </div>
-    </section>
-
-    <footer
-      class="relative overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-gray-700"
-    >
-      <!-- Animated background elements -->
-      <div class="absolute inset-0 overflow-hidden">
-        <div
-          class="absolute top-20 left-20 w-64 h-64 bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-full mix-blend-multiply filter blur-xl animate-pulse"
-        ></div>
-        <div
-          class="absolute bottom-20 right-20 w-80 h-80 bg-gradient-to-r from-blue-500/10 to-cyan-500/10 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-1000"
-        ></div>
-        <div
-          class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-gradient-to-r from-green-500/10 to-emerald-500/10 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-500"
-        ></div>
-      </div>
-
-      <div class="relative z-10">
-        <!-- Main Footer Content -->
-        <div class="container mx-auto px-4 py-16">
-          <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
-            <!-- Brand Section -->
-            <div class="lg:col-span-2">
-              <div class="mb-6">
-                <div class="flex items-center gap-3 mb-4">
-                  <div class="relative">
-                    <div
-                      class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg"
-                    >
-                      <img
-                        src="dist/img/svg/personal_icon.svg"
-                        alt="Ftthreign Icon"
-                        srcset=""
-                      />
-                    </div>
-                    <div
-                      class="absolute -inset-1 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl blur opacity-30"
-                    ></div>
-                  </div>
-                  <h3
-                    class="text-2xl font-bold bg-gradient-to-r from-purple-400 via-pink-400 to-orange-400 bg-clip-text text-transparent"
-                  >
-                    Fadhil Abdul Fattah
-                  </h3>
+    <!-- Main Portal Frame -->
+    <div class="min-h-screen pt-28 lg:pt-36 pb-20 relative">
+      <div class="container mx-auto px-4 lg:px-8 relative z-10">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- LEFT / MAIN DATA COLUMN (9 Columns) -->
+          <main class="lg:col-span-9 space-y-20 lg:space-y-32">
+            
+            <!-- Certifications Section -->
+            <section id="certificates" class="space-y-12">
+              <div class="space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-obsidian-surface border border-obsidian-border rounded-full">
+                  <span class="text-xs font-semibold font-mono tracking-widest text-slate-400 uppercase">Achievements</span>
                 </div>
-                <p class="text-slate-300 leading-relaxed mb-6 max-w-md">
-                  Passionate Informatics Engineering student creating modern web
-                  and mobile app experiences with cutting-edge technologies.
-                  Always learning, always growing.
+                <h1 class="text-3xl lg:text-5xl font-extrabold tracking-tighter text-white">
+                  Verified Certifications
+                </h1>
+                <p class="text-base text-slate-400 max-w-2xl leading-relaxed">
+                  Verified professional credentials and accomplishments across Web Frameworks, Mobile Architecture, Cloud Infrastructure, and general IT systems.
                 </p>
-
-                <!-- Contact Info -->
-                <div class="space-y-3 text-slate-300 text-sm">
-                  <div class="flex items-center gap-3">
-                    <i class="bx bx-map-pin"></i>
-                    <span>Lampung, Indonesia</span>
-                  </div>
-                  <div class="flex items-center gap-3">
-                    <i class="bx bxl-gmail"></i>
-                    <span>fadhilfattah4393@gmail.com</span>
-                  </div>
-                  <div class="flex items-center gap-3">
-                    <i class="bx bxl-whatsapp"></i>
-                    <span>+62 813 6905 1268</span>
-                  </div>
-                </div>
               </div>
-            </div>
 
-            <!-- Quick Links -->
-            <div>
-              <h4 class="text-lg font-semibold text-white mb-6 relative">
-                Quick Links
-                <div
-                  class="absolute -bottom-2 left-0 w-12 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full"
-                ></div>
-              </h4>
-              <ul class="space-y-3 text-sm text-slate-300">
-                <li>
-                  <a
-                    href="index.html#home"
-                    class="hover:text-purple-400 transition-colors duration-300 flex items-center gap-2 group"
-                    ><div
-                      class="w-1 h-1 bg-purple-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                    ></div>
-                    Home</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="index.html#profile"
-                    class="hover:text-purple-400 transition-colors duration-300 flex items-center gap-2 group"
-                    ><div
-                      class="w-1 h-1 bg-purple-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                    ></div>
-                    Profile</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="index.html#skills"
-                    class="hover:text-purple-400 transition-colors duration-300 flex items-center gap-2 group"
-                    ><div
-                      class="w-1 h-1 bg-purple-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                    ></div>
-                    Skills</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="index.html#project"
-                    class="hover:text-purple-400 transition-colors duration-300 flex items-center gap-2 group"
-                    ><div
-                      class="w-1 h-1 bg-purple-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                    ></div>
-                    Projects</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="certificates.html"
-                    class="hover:text-purple-400 transition-colors duration-300 flex items-center gap-2 group"
-                    ><div
-                      class="w-1 h-1 bg-purple-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                    ></div>
-                    Certificates</a
-                  >
-                </li>
-                <li>
-                  <a
-                    href="index.html#contact"
-                    class="hover:text-purple-400 transition-colors duration-300 flex items-center gap-2 group"
-                    ><div
-                      class="w-1 h-1 bg-purple-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                    ></div>
-                    Contact</a
-                  >
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
+              <!-- Filter Navigation Bar -->
+              <div class="flex flex-wrap items-center gap-2 pb-2 border-b border-obsidian-border" id="category-filters">
+                <!-- Filters injected via certification.js -->
+              </div>
 
-        <!-- Social Links Section -->
-        <div class="border-t border-slate-700">
-          <div class="container mx-auto px-4 py-8">
-            <div
-              class="flex flex-col md:flex-row items-center justify-between gap-6"
-            >
-              <div class="flex items-center gap-4">
-                <span class="text-slate-400 text-sm font-medium"
-                  >Follow me:</span
+              <!-- Grid display -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="certificates-grid">
+                <!-- Cards dynamically loaded -->
+              </div>
+
+              <!-- Load More button center block -->
+              <div class="flex justify-center pt-4">
+                <button id="load-more" style="display: none;"></button>
+              </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experiences" class="space-y-12 border-t border-obsidian-border pt-20">
+              <div class="space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-obsidian-surface border border-obsidian-border rounded-full">
+                  <span class="text-xs font-semibold font-mono tracking-widest text-slate-400 uppercase">Career Map</span>
+                </div>
+                <h2 class="text-3xl lg:text-4xl font-bold tracking-tight text-white">
+                  Professional Experience
+                </h2>
+                <p class="text-base text-slate-400 max-w-2xl leading-relaxed">
+                  A timeline tracking my experience across software engineering, academic systems, and community contributions.
+                </p>
+              </div>
+
+              <!-- Categories Toggles -->
+              <div class="flex items-center gap-2 p-1 bg-obsidian-surface border border-obsidian-border rounded-2xl w-fit">
+                <button
+                  data-category="work"
+                  class="category-btn whitespace-nowrap px-6 py-2.5 sm:px-8 sm:py-3 rounded-xl font-semibold transition-all duration-200 select-none bg-white text-black border border-white shadow-lg"
                 >
-                <div class="flex gap-3">
-                  <a
-                    href="https://www.instagram.com/fadhil_fattah/"
-                    target="_blank"
-                    class="group relative w-10 h-10 rounded-full border border-slate-600 flex items-center justify-center text-slate-400 hover:bg-gradient-to-r hover:from-purple-500 hover:to-pink-500 hover:border-transparent hover:scale-110 hover:shadow-lg transition-all duration-300"
-                  >
-                    <i class="bx bxl-instagram"></i>
-                  </a>
-                  <a
-                    href="https://github.com/Ftthreign"
-                    target="_blank"
-                    class="group relative w-10 h-10 rounded-full border border-slate-600 flex items-center justify-center text-slate-400 hover:bg-gradient-to-r hover:from-gray-700 hover:to-gray-900 hover:border-transparent hover:scale-110 hover:shadow-lg transition-all duration-300"
-                  >
-                    <i class="bx bxl-github"></i>
-                  </a>
-                  <a
-                    href="https://www.linkedin.com/in/fadhil-abdul-fattah/"
-                    target="_blank"
-                    class="group relative w-10 h-10 rounded-full border border-slate-600 flex items-center justify-center text-slate-400 hover:bg-gradient-to-r hover:from-blue-500 hover:to-blue-700 hover:border-transparent hover:scale-110 hover:shadow-lg transition-all duration-300"
-                  >
-                    <i class="bx bxl-linkedin"></i>
-                  </a>
+                  Work Experience
+                </button>
+                <button
+                  data-category="education"
+                  class="category-btn whitespace-nowrap px-6 py-2.5 sm:px-8 sm:py-3 rounded-xl font-semibold transition-all duration-200 select-none bg-obsidian-surface border border-obsidian-border text-slate-400 hover:text-white"
+                >
+                  Education Route
+                </button>
+              </div>
+
+              <!-- Accordion list -->
+              <div class="grid grid-cols-1 gap-6" id="experience-grid">
+                <!-- Populated dynamically -->
+              </div>
+            </section>
+
+          </main>
+
+          <!-- RIGHT SIDEBAR (3 Columns) - Fixed Desktop Tracker -->
+          <aside class="hidden lg:block lg:col-span-3 sticky top-36 space-y-6">
+            <div class="spotlight-card p-6 space-y-6">
+              
+              <!-- Title -->
+              <div class="space-y-1">
+                <h4 class="text-xs font-bold font-mono tracking-widest text-slate-500 uppercase">Navigation Monitor</h4>
+                <p class="text-sm font-semibold text-white tracking-tight">Achievements Board</p>
+              </div>
+
+              <!-- Progress bar indicator -->
+              <div class="space-y-2">
+                <div class="flex items-center justify-between text-xs font-mono">
+                  <span class="text-slate-400">Page Transit</span>
+                  <span id="progressPercentage" class="text-white font-bold">0%</span>
+                </div>
+                <div class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden">
+                  <div id="progressBar" class="w-0 h-full bg-electric-indigo transition-all duration-100"></div>
                 </div>
               </div>
 
-              <div class="flex items-center gap-4 text-slate-400 text-xs">
-                <div class="flex items-center gap-2">
-                  <span>2023</span>
-                  <span> - </span>
-                  <span id="year"></span>
-                </div>
-                <div class="flex items-center gap-1">
-                  <span>| Made with</span>
-                  <span
-                    class="group relative w-10 h-10 flex items-center justify-center text-rose-400 hover:bg-gradient-to-r hover:from-rose-500 hover:to-pink-500 hover:text-white hover:border-transparent hover:scale-110 hover:shadow-lg animate-pulse transition-all duration-300"
-                  >
-                    <i class="bx bxs-heart"></i>
-                  </span>
-                  <span>by Fadhil Abdul Fattah</span>
-                </div>
+              <!-- Section maps -->
+              <div class="border-t border-obsidian-border/50 pt-4">
+                <ul class="space-y-4">
+                  <li>
+                    <a href="#certificates" class="block text-slate-400 hover:text-white transition duration-200 font-mono text-xs tracking-wider uppercase">
+                      Certifications
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#experiences" class="block text-slate-400 hover:text-white transition duration-200 font-mono text-xs tracking-wider uppercase">
+                      Experiences
+                    </a>
+                  </li>
+                  <li class="border-t border-obsidian-border/50 pt-3">
+                    <a href="index.html" class="flex items-center gap-1.5 text-slate-400 hover:text-white transition duration-200 font-mono text-xs tracking-wider uppercase">
+                      <i class="bx bx-left-arrow-alt text-base"></i>
+                      <span>Back to Home</span>
+                    </a>
+                  </li>
+                </ul>
               </div>
+
             </div>
-          </div>
+          </aside>
+
         </div>
 
-        <button
-          onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
-          class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white shadow-lg hover:shadow-xl transition-all duration-300 z-50 group"
-          aria-label="Scroll to top"
-        >
-          <span
-            class="w-5 h-5 group-hover:-translate-y-1 transition-transform duration-300"
-          >
-            <i class="bx bx-chevrons-up bx-md"></i>
-          </span>
-        </button>
       </div>
-    </footer>
+    </div>
 
-    <script src="dist/js/navbar.js"></script>
-    <script src="dist/js/certification.js"></script>
-    <script src="dist/js/experience.js"></script>
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
+    <!-- Footer Section (Dynamically Injected) -->
+    <footer id="footer-injection-point"></footer>
+
+    <!-- Script Orchestration -->
+    <script type="module" src="dist/js/main.js"></script>
   </body>
 </html>

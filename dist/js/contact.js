@@ -1,58 +1,74 @@
-const contactForm = document.getElementById("contactForm");
-const nameInput = contactForm.querySelector("#name");
-const emailInput = contactForm.querySelector("#email");
-const messageTextarea = contactForm.querySelector("#message");
-const submitButton = document.getElementById("submitButton");
-const contactFormContent = document.getElementById("contactFormContent");
-const successMessageContent = document.getElementById("successMessageContent");
-const quickMessageButtons = document.getElementById("quickMessageButtons");
+/**
+ * Contact Form Module (ES Module)
+ */
 
-let isSubmitting = false;
-let isSubmitted = false;
+export function initContact() {
+  const contactForm = document.getElementById("contactForm");
+  if (!contactForm) return;
 
-const handleInputChange = (event) => {
-  if (event.target.id === "name") {
-    nameInput.value = event.target.value;
-  } else if (event.target.id === "email") {
-    emailInput.value = event.target.value;
-  } else if (event.target.id === "message") {
-    messageTextarea.value = event.target.value;
-  }
-};
+  const nameInput = contactForm.querySelector("#name");
+  const emailInput = contactForm.querySelector("#email");
+  const messageTextarea = contactForm.querySelector("#message");
+  const submitButton = document.getElementById("submitButton");
+  const contactFormContent = document.getElementById("contactFormContent");
+  const successMessageContent = document.getElementById("successMessageContent");
 
-const handleQuickMessage = (message) => {
-  messageTextarea.value = message;
-};
+  let isSubmitting = false;
 
-const handleSubmit = async (event) => {
-  event.preventDefault();
-  if (isSubmitting) return;
+  const handleInputChange = (event) => {
+    const target = event.target;
+    if (target.id === "name") {
+      nameInput.value = target.value;
+    } else if (target.id === "email") {
+      emailInput.value = target.value;
+    } else if (target.id === "message") {
+      messageTextarea.value = target.value;
+    }
+  };
 
-  isSubmitting = true;
-  submitButton.disabled = true;
-  submitButton.innerHTML = `<div class="flex items-center gap-2"><div class="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>Sending...</div>`;
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    if (isSubmitting) return;
 
-  await new Promise((resolve) => setTimeout(resolve, 2000));
+    isSubmitting = true;
+    submitButton.disabled = true;
+    submitButton.innerHTML = `
+      <div class="flex items-center gap-2.5">
+        <div class="w-4 h-4 border-2 border-slate-900 border-t-white rounded-full animate-spin"></div>
+        <span>Transmission in progress...</span>
+      </div>`;
 
-  isSubmitted = true;
-  isSubmitting = false;
+    // Simulate standard 2-second transit latency
+    await new Promise((resolve) => setTimeout(resolve, 2000));
 
-  contactFormContent.classList.add("hidden");
-  successMessageContent.classList.remove("hidden");
+    isSubmitting = false;
 
-  setTimeout(() => {
-    isSubmitted = false;
-    nameInput.value = "";
-    emailInput.value = "";
-    messageTextarea.value = "";
-    contactFormContent.classList.remove("hidden");
-    successMessageContent.classList.add("hidden");
-    submitButton.disabled = false;
-    submitButton.innerHTML = `<div class="flex items-center gap-2"><svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>Send Message</div>`;
-  }, 3000);
-};
+    if (contactFormContent && successMessageContent) {
+      contactFormContent.classList.add("hidden");
+      successMessageContent.classList.remove("hidden");
+    }
 
-nameInput.addEventListener("input", handleInputChange);
-emailInput.addEventListener("input", handleInputChange);
-messageTextarea.addEventListener("input", handleInputChange);
-contactForm.addEventListener("submit", handleSubmit);
+    setTimeout(() => {
+      nameInput.value = "";
+      emailInput.value = "";
+      messageTextarea.value = "";
+      
+      if (contactFormContent && successMessageContent) {
+        contactFormContent.classList.remove("hidden");
+        successMessageContent.classList.add("hidden");
+      }
+      
+      submitButton.disabled = false;
+      submitButton.innerHTML = `
+        <div class="flex items-center gap-2">
+          <i class="bx bx-send text-base group-hover:translate-x-0.5 transition-transform"></i>
+          <span>Send Message</span>
+        </div>`;
+    }, 4000);
+  };
+
+  nameInput.addEventListener("input", handleInputChange);
+  emailInput.addEventListener("input", handleInputChange);
+  messageTextarea.addEventListener("input", handleInputChange);
+  contactForm.addEventListener("submit", handleSubmit);
+}
