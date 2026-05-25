@@ -1665,6 +1665,15 @@ html.light .tech-badge {
   row-gap: 0.5rem;
 }
 
+.gap-x-8 {
+  -moz-column-gap: 2rem;
+       column-gap: 2rem;
+}
+
+.gap-y-4 {
+  row-gap: 1rem;
+}
+
 .space-y-1 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-y-reverse: 0;
   margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
@@ -1735,6 +1744,10 @@ html.light .tech-badge {
 
 .overflow-y-auto {
   overflow-y: auto;
+}
+
+.overflow-x-hidden {
+  overflow-x: hidden;
 }
 
 .scroll-smooth {
@@ -1998,6 +2011,34 @@ html.light .tech-badge {
 
 .bg-white\/90 {
   background-color: rgb(255 255 255 / 0.9);
+}
+
+.bg-electric-cyan\/40 {
+  background-color: rgb(6 182 212 / 0.4);
+}
+
+.bg-electric-cyan\/60 {
+  background-color: rgb(6 182 212 / 0.6);
+}
+
+.bg-electric-cyan\/80 {
+  background-color: rgb(6 182 212 / 0.8);
+}
+
+.bg-electric-emerald\/60 {
+  background-color: rgb(16 185 129 / 0.6);
+}
+
+.bg-electric-indigo\/50 {
+  background-color: rgb(99 102 241 / 0.5);
+}
+
+.bg-electric-indigo\/60 {
+  background-color: rgb(99 102 241 / 0.6);
+}
+
+.bg-electric-indigo\/80 {
+  background-color: rgb(99 102 241 / 0.8);
 }
 
 .bg-\[radial-gradient\(circle_400px_at_var\(--mouse-x\2c _0px\)_var\(--mouse-y\2c _0px\)\2c _rgba\(99\2c 102\2c 241\2c 0\.065\)\2c _transparent_85\%\)\] {
@@ -2571,6 +2612,12 @@ html.light .tech-badge {
 .shadow-xl {
   --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
   --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-\[0_0_8px_rgba\(16\2c 185\2c 129\2c 0\.4\)\] {
+  --tw-shadow: 0 0 8px rgba(16,185,129,0.4);
+  --tw-shadow-colored: 0 0 8px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 

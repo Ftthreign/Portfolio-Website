@@ -2,7 +2,7 @@
 <html lang="en" class="scroll-smooth">
   <head>
     <script>
-      (function() {
+      (function () {
         const theme = localStorage.getItem("theme") || "dark";
         if (theme === "light") {
           document.documentElement.classList.add("light");
@@ -32,7 +32,7 @@
     />
   </head>
   <body
-    class="bg-obsidian-bg font-sans text-slate-400 select-none antialiased dotted-grid"
+    class="bg-obsidian-bg font-sans text-slate-400 select-none antialiased dotted-grid overflow-x-hidden"
   >
     <header id="header-injection-point"></header>
 
@@ -264,8 +264,6 @@
                 </div>
               </div>
             </div>
-
-
           </div>
 
           <!-- Right Column: Interactive Charts & Spotlight Repos (lg:col-span-8) -->
@@ -287,9 +285,18 @@
                     GitHub Contribution Grid
                   </h3>
                 </div>
-                <span class="text-[10px] text-slate-500 font-mono"
-                  >PAST 365 DAYS</span
-                >
+                <div class="flex items-center gap-3">
+                  <span class="text-[10px] text-slate-500 font-mono"
+                    >PAST 365 DAYS</span
+                  >
+                  <button
+                    id="refresh-github-btn"
+                    class="relative w-7 h-7 flex items-center justify-center rounded-lg bg-obsidian-elevated border border-obsidian-border hover:border-electric-indigo/40 hover:text-white transition-all duration-300 active:scale-95 cursor-pointer shadow-md text-slate-400"
+                    title="Refresh GitHub telemetry"
+                  >
+                    <i class="bx bx-refresh text-base" id="refresh-github-icon"></i>
+                  </button>
+                </div>
               </div>
 
               <!-- Grid Wrapper -->
@@ -317,7 +324,10 @@
                   <span>Less</span>
                   <span
                     class="w-2.5 h-2.5 rounded-[2px]"
-                    style="background-color: var(--contrib-bg-0); border: 1px solid var(--contrib-border-0);"
+                    style="
+                      background-color: var(--contrib-bg-0);
+                      border: 1px solid var(--contrib-border-0);
+                    "
                   ></span>
                   <span
                     class="w-2.5 h-2.5 bg-electric-indigo/20 rounded-[2px]"
@@ -351,15 +361,24 @@
                     Coding Activity Telemetry
                   </h3>
                 </div>
-                <a
-                  href="https://wakatime.com/@Ftthreign"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-[10px] text-slate-500 hover:text-white font-mono flex items-center gap-1 transition-colors uppercase tracking-wider"
-                >
-                  <span>WakaTime Profile</span>
-                  <i class="bx bx-link-external text-[10px]"></i>
-                </a>
+                <div class="flex items-center gap-3">
+                  <a
+                    href="https://wakatime.com/@Ftthreign"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-[10px] text-slate-500 hover:text-white font-mono flex items-center gap-1 transition-colors uppercase tracking-wider"
+                  >
+                    <span>WakaTime Profile</span>
+                    <i class="bx bx-link-external text-[10px]"></i>
+                  </a>
+                  <button
+                    id="refresh-wakatime-btn"
+                    class="relative w-7 h-7 flex items-center justify-center rounded-lg bg-obsidian-elevated border border-obsidian-border hover:border-electric-indigo/40 hover:text-white transition-all duration-300 active:scale-95 cursor-pointer shadow-md text-slate-400"
+                    title="Refresh WakaTime stats"
+                  >
+                    <i class="bx bx-refresh text-base" id="refresh-wakatime-icon"></i>
+                  </button>
+                </div>
               </div>
 
               <!-- Languages Custom Progress Bars -->
@@ -370,87 +389,177 @@
                   Top Programming Languages
                 </h4>
                 <div
-                  class="space-y-3 font-mono text-[11px]"
+                  class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4 font-mono text-[11px]"
                   id="wakatime-stats-bars"
                 >
-                  <!-- Custom styled HSL percentage bars -->
+                  <!-- Kotlin -->
                   <div class="space-y-1.5">
                     <div class="flex justify-between">
                       <span class="text-white font-medium">Kotlin</span>
-                      <span class="text-slate-500">35% (Active)</span>
+                      <span class="text-slate-500">28% (Active)</span>
                     </div>
                     <div
                       class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
                     >
                       <div
-                        class="h-full bg-electric-indigo w-[35%] shadow-[0_0_8px_rgba(99,102,241,0.5)]"
+                        class="h-full bg-electric-indigo shadow-[0_0_8px_rgba(99,102,241,0.5)] transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="28%"
                       ></div>
                     </div>
                   </div>
+
+                  <!-- PHP (Laravel) -->
                   <div class="space-y-1.5">
                     <div class="flex justify-between">
                       <span class="text-white font-medium">PHP (Laravel)</span>
-                      <span class="text-slate-500">30%</span>
+                      <span class="text-slate-500">22%</span>
                     </div>
                     <div
                       class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
                     >
                       <div
-                        class="h-full bg-electric-cyan w-[30%] shadow-[0_0_8px_rgba(6,182,212,0.5)]"
+                        class="h-full bg-electric-cyan shadow-[0_0_8px_rgba(6,182,212,0.5)] transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="22%"
                       ></div>
                     </div>
                   </div>
+
+                  <!-- TypeScript -->
                   <div class="space-y-1.5">
                     <div class="flex justify-between">
-                      <span class="text-white font-medium">TypeScript / JavaScript</span>
-                      <span class="text-slate-500">25%</span>
+                      <span class="text-white font-medium">TypeScript</span>
+                      <span class="text-slate-500">15%</span>
                     </div>
                     <div
                       class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
                     >
-                      <div class="h-full bg-electric-indigo/70 w-[25%]"></div>
+                      <div
+                        class="h-full bg-electric-indigo/80 transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="15%"
+                      ></div>
                     </div>
                   </div>
+
+                  <!-- JavaScript -->
                   <div class="space-y-1.5">
                     <div class="flex justify-between">
-                      <span class="text-white font-medium"
-                        >HTML / CSS / Others</span
-                      >
+                      <span class="text-white font-medium">JavaScript</span>
                       <span class="text-slate-500">10%</span>
                     </div>
                     <div
                       class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
                     >
-                      <div class="h-full bg-electric-cyan/70 w-[10%]"></div>
+                      <div
+                        class="h-full bg-electric-cyan/80 transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="10%"
+                      ></div>
                     </div>
                   </div>
-                </div>
-              </div>
 
-              <!-- Real WakaTime Iframe Embed Container (Dynamic/Configurable) -->
-              <div class="space-y-4 pt-4 border-t border-obsidian-border/30">
-                <h4
-                  class="text-xs font-semibold text-slate-300 font-mono uppercase tracking-wider"
-                >
-                  Weekly Development Distribution
-                </h4>
-                <div
-                  class="relative w-full overflow-hidden rounded-xl bg-obsidian-elevated/40 border border-obsidian-border/50 p-6 flex flex-col items-center justify-center text-center space-y-4 min-h-[160px]"
-                  id="waka-embed-box"
-                >
-                  <div class="text-slate-500 text-xs font-mono max-w-md">
-                    <i
-                      class="bx bx-bar-chart-alt-2 text-2xl text-electric-indigo mb-2 animate-bounce-slow"
-                    ></i>
-                    <p class="text-slate-400 font-semibold mb-1">
-                      Secure WakaTime Live Integration Available
-                    </p>
-                    <p class="text-[10px] text-slate-500 leading-relaxed">
-                      Simply toggle your WakaTime profile charts to
-                      <b>public</b> in WakaTime Settings, copy the shareable
-                      embed iframe URL, and paste it into the telemetry config
-                      in <code>dashboard.js</code>.
-                    </p>
+                  <!-- Python -->
+                  <div class="space-y-1.5">
+                    <div class="flex justify-between">
+                      <span class="text-white font-medium">Python</span>
+                      <span class="text-slate-500">8%</span>
+                    </div>
+                    <div
+                      class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
+                    >
+                      <div
+                        class="h-full bg-electric-emerald shadow-[0_0_8px_rgba(16,185,129,0.4)] transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="8%"
+                      ></div>
+                    </div>
+                  </div>
+
+                  <!-- SQL (PostgreSQL) -->
+                  <div class="space-y-1.5">
+                    <div class="flex justify-between">
+                      <span class="text-white font-medium">SQL (PostgreSQL)</span>
+                      <span class="text-slate-500">6%</span>
+                    </div>
+                    <div
+                      class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
+                    >
+                      <div
+                        class="h-full bg-electric-cyan/60 transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="6%"
+                      ></div>
+                    </div>
+                  </div>
+
+                  <!-- Java -->
+                  <div class="space-y-1.5">
+                    <div class="flex justify-between">
+                      <span class="text-white font-medium">Java</span>
+                      <span class="text-slate-500">4%</span>
+                    </div>
+                    <div
+                      class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
+                    >
+                      <div
+                        class="h-full bg-electric-indigo/60 transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="4%"
+                      ></div>
+                    </div>
+                  </div>
+
+                  <!-- HTML / CSS -->
+                  <div class="space-y-1.5">
+                    <div class="flex justify-between">
+                      <span class="text-white font-medium">HTML / CSS</span>
+                      <span class="text-slate-500">3%</span>
+                    </div>
+                    <div
+                      class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
+                    >
+                      <div
+                        class="h-full bg-electric-emerald/60 transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="3%"
+                      ></div>
+                    </div>
+                  </div>
+
+                  <!-- Go (Golang) -->
+                  <div class="space-y-1.5">
+                    <div class="flex justify-between">
+                      <span class="text-white font-medium">Go (Golang)</span>
+                      <span class="text-slate-500">2%</span>
+                    </div>
+                    <div
+                      class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
+                    >
+                      <div
+                        class="h-full bg-electric-indigo/50 transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="2%"
+                      ></div>
+                    </div>
+                  </div>
+
+                  <!-- HCL (Terraform) -->
+                  <div class="space-y-1.5">
+                    <div class="flex justify-between">
+                      <span class="text-white font-medium">HCL (Terraform)</span>
+                      <span class="text-slate-500">2%</span>
+                    </div>
+                    <div
+                      class="w-full h-1.5 bg-obsidian-elevated border border-obsidian-border rounded-full overflow-hidden"
+                    >
+                      <div
+                        class="h-full bg-electric-cyan/40 transition-all duration-1000 ease-out"
+                        style="width: 0%"
+                        data-percent="2%"
+                      ></div>
+                    </div>
                   </div>
                 </div>
               </div>

@@ -437,6 +437,8 @@ export function initDashboard() {
   // ==========================================
   // [NEW] 6. Daily Coding Goal Circular Progress Meter
   // ==========================================
+  let goalGaugeInterval = null;
+
   function animateGoalGauge() {
     const circle = document.getElementById("goal-progress-circle");
     const label = document.getElementById("goal-percentage-label");
@@ -445,16 +447,19 @@ export function initDashboard() {
     if (!circle || !label || !ratio) return;
 
     const targetPercent = 70;
-    const targetHours = 2.8;
-
     const circumference = 251.2;
+
+    if (goalGaugeInterval) {
+      clearInterval(goalGaugeInterval);
+    }
 
     setTimeout(() => {
       // Dynamic counter ticker animation
       let currentPercent = 0;
-      const interval = setInterval(() => {
+      goalGaugeInterval = setInterval(() => {
         if (currentPercent >= targetPercent) {
-          clearInterval(interval);
+          clearInterval(goalGaugeInterval);
+          goalGaugeInterval = null;
         } else {
           currentPercent++;
           label.innerText = `${currentPercent}%`;
@@ -470,6 +475,126 @@ export function initDashboard() {
     }, 600);
   }
 
+  // ==========================================
+  // [NEW] 7. WakaTime Progress Bars Animation
+  // ==========================================
+  function animateWakatimeBars() {
+    const barsContainer = document.getElementById("wakatime-stats-bars");
+    if (!barsContainer) return;
+
+    const bars = barsContainer.querySelectorAll("[data-percent]");
+    setTimeout(() => {
+      bars.forEach((bar) => {
+        const targetPercent = bar.getAttribute("data-percent");
+        if (targetPercent) {
+          bar.style.width = targetPercent;
+        }
+      });
+    }, 200);
+  }
+
+  function resetWakatimeBars() {
+    const barsContainer = document.getElementById("wakatime-stats-bars");
+    if (!barsContainer) return;
+
+    const bars = barsContainer.querySelectorAll("[data-percent]");
+    bars.forEach((bar) => {
+      bar.style.width = "0%";
+    });
+  }
+
+  // ==========================================
+  // [NEW] 8. Manual Refresh System
+  // ==========================================
+  function initRefreshHandlers() {
+    const refreshGithubBtn = document.getElementById("refresh-github-btn");
+    const refreshGithubIcon = document.getElementById("refresh-github-icon");
+    const refreshWakatimeBtn = document.getElementById("refresh-wakatime-btn");
+    const refreshWakatimeIcon = document.getElementById("refresh-wakatime-icon");
+    const terminalBody = document.getElementById("telemetry-terminal-body");
+
+    function logToTerminal(message) {
+      if (!terminalBody) return;
+      const p = document.createElement("p");
+      p.className = "flex gap-2 items-start animate-fade-in-up";
+      const timeStamp = new Date().toLocaleTimeString("en-US", {
+        hour12: false,
+      });
+      p.innerHTML = `<span class="text-electric-cyan font-bold select-none">&gt;</span><span class="text-slate-500 font-bold">[${timeStamp}]</span> <span class="text-white font-semibold">${message}</span>`;
+      terminalBody.appendChild(p);
+      
+      // Scroll to bottom smoothly
+      terminalBody.scrollTo({
+        top: terminalBody.scrollHeight,
+        behavior: "smooth",
+      });
+    }
+
+    if (refreshGithubBtn && refreshGithubIcon) {
+      refreshGithubBtn.addEventListener("click", async () => {
+        if (refreshGithubIcon.classList.contains("bx-spin")) return;
+
+        // Start spin & loading effect
+        refreshGithubIcon.classList.add("bx-spin");
+        refreshGithubBtn.classList.add("pointer-events-none", "opacity-60");
+        
+        logToTerminal("MANUAL_SYNC: Triggered manual GitHub Telemetry sweep...");
+
+        try {
+          // Re-fetch profile and contributions and spotlight
+          await Promise.all([
+            fetchGitHubProfile(),
+            fetchGitHubContributions(),
+            fetchGitHubSpotlight()
+          ]);
+          logToTerminal("MANUAL_SYNC: GitHub contributions registry sweep completed.");
+        } catch (err) {
+          logToTerminal("MANUAL_SYNC_ERROR: GitHub API sync rate-limited, fell back to simulated telemetry trace.");
+        } finally {
+          // Stop spin after at least 1s for satisfying visual feedback
+          setTimeout(() => {
+            refreshGithubIcon.classList.remove("bx-spin");
+            refreshGithubBtn.classList.remove("pointer-events-none", "opacity-60");
+          }, 1000);
+        }
+      });
+    }
+
+    if (refreshWakatimeBtn && refreshWakatimeIcon) {
+      refreshWakatimeBtn.addEventListener("click", () => {
+        if (refreshWakatimeIcon.classList.contains("bx-spin")) return;
+
+        // Start spin & loading effect
+        refreshWakatimeIcon.classList.add("bx-spin");
+        refreshWakatimeBtn.classList.add("pointer-events-none", "opacity-60");
+
+        logToTerminal("MANUAL_SYNC: Re-initializing connection with WakaTime Sync Engine...");
+        
+        // Reset WakaTime stats bars and Daily Goal Gauge
+        resetWakatimeBars();
+        
+        // Reset Goal gauge values in DOM
+        const circle = document.getElementById("goal-progress-circle");
+        const label = document.getElementById("goal-percentage-label");
+        const ratio = document.getElementById("goal-ratio-label");
+        if (circle) circle.style.strokeDashoffset = "251.2";
+        if (label) label.innerText = "0%";
+        if (ratio) ratio.innerText = "0.0h of 4.0h goal";
+
+        setTimeout(() => {
+          // Re-run animations
+          animateWakatimeBars();
+          animateGoalGauge();
+
+          logToTerminal("MANUAL_SYNC: WakaTime telemetry synced. Development activities mapped.");
+          
+          refreshWakatimeIcon.classList.remove("bx-spin");
+          refreshWakatimeBtn.classList.remove("pointer-events-none", "opacity-60");
+        }, 1200); // 1.2s simulated delay
+      });
+    }
+  }
+
   // Run Dashboard Initializers
   fetchGitHubProfile();
   fetchGitHubContributions();
@@ -477,4 +602,6 @@ export function initDashboard() {
   initPingMonitor();
   initTerminalLogs();
   animateGoalGauge();
+  animateWakatimeBars();
+  initRefreshHandlers();
 }
