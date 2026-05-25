@@ -1183,6 +1183,10 @@ html.light .tech-badge {
   max-height: 90vh;
 }
 
+.max-h-\[75vh\] {
+  max-height: 75vh;
+}
+
 .min-h-\[120px\] {
   min-height: 120px;
 }

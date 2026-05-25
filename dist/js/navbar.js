@@ -169,7 +169,7 @@ const bottomLine = menuToggle.querySelector(".bottom-line");
 menuToggle.addEventListener("click", () => {
   const isOpen = !mobileMenu.classList.contains("max-h-0");
 
-  mobileMenu.classList.toggle("max-h-96", !isOpen);
+  mobileMenu.classList.toggle("max-h-[75vh]", !isOpen);
   mobileMenu.classList.toggle("opacity-100", !isOpen);
   mobileMenu.classList.toggle("pointer-events-none", isOpen);
   mobileMenu.classList.toggle("max-h-0", isOpen);
@@ -189,7 +189,7 @@ mobileBackdrop.addEventListener("click", () => {
 });
 
 function closeMenu() {
-  mobileMenu.classList.remove("max-h-96", "opacity-100");
+  mobileMenu.classList.remove("max-h-[75vh]", "opacity-100");
   mobileMenu.classList.add("max-h-0", "opacity-0", "pointer-events-none");
   mobileBackdrop.classList.add("hidden");
 

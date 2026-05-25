@@ -124,7 +124,7 @@ export function getNavbarHTML(activeSection, isHomePage) {
       </div>
 
       <!-- Mobile Navigation Drawer -->
-      <div id="mobile-menu" class="lg:hidden max-h-0 overflow-hidden opacity-0 pointer-events-none transition-all duration-300 pb-4">
+      <div id="mobile-menu" class="lg:hidden max-h-0 overflow-y-auto opacity-0 pointer-events-none transition-all duration-300 pb-4">
         <ul class="space-y-1.5 bg-obsidian-surface border border-obsidian-border p-3 rounded-2xl shadow-xl shadow-black/40">
           ${mobileLinks}
         </ul>
