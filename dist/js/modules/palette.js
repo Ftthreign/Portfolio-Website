@@ -42,13 +42,13 @@ export function initCommandPalette() {
 
   // Append FAB guide button to DOM
   const fabHTML = `
-    <div id="cmd-fab" class="fixed bottom-6 right-6 z-[90]">
+    <div id="cmd-fab" class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[90]">
       <button
         id="cmd-fab-btn"
-        class="flex items-center gap-2.5 px-4 py-3 bg-[#0B0D10]/95 backdrop-blur-md border border-[#181C24] hover:border-electric-indigo/40 rounded-full shadow-lg shadow-black/40 text-slate-400 hover:text-white transition-all duration-300 group hover:scale-105 active:scale-95 text-xs font-semibold select-none font-sans"
+        class="flex items-center justify-center gap-2.5 p-3.5 sm:px-4 sm:py-3 bg-[#0B0D10]/95 backdrop-blur-md border border-[#181C24] hover:border-electric-indigo/40 rounded-full shadow-lg shadow-black/40 text-slate-400 hover:text-white transition-all duration-300 group hover:scale-105 active:scale-95 text-xs font-semibold select-none font-sans"
       >
-        <i class="bx bx-terminal text-sm text-electric-indigo group-hover:animate-pulse"></i>
-        <span>Command Center</span>
+        <i class="bx bx-terminal text-xl sm:text-sm text-electric-indigo group-hover:animate-pulse"></i>
+        <span class="hidden sm:inline">Command Center</span>
         <kbd class="hidden sm:inline-block px-1.5 py-0.5 font-mono text-[9px] text-slate-400 bg-[#050607] border border-[#181C24] rounded group-hover:border-electric-indigo/30">Ctrl + K</kbd>
       </button>
     </div>
