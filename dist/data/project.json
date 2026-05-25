@@ -3,24 +3,39 @@
     "id": 1,
     "title": "Comic Workspace",
     "description": "A platform to display a list of recommended comics for reading, designed with an intuitive user interface.",
+    "long_description": "Comic Workspace is an immersive, developer-curated catalog platform designed for reading fans and comic enthusiasts. It focuses on lightning-fast rendering of book covers, layout customizability, and bookmark saving, all wrapped in a premium obsidian-dark grid interface with seamless category filtering.",
     "category": "Web Development",
     "image": "./dist/img/project/project1.png",
-    "link": null
+    "link": null,
+    "tech_stack": ["HTML5", "Vanilla CSS", "JavaScript (ES6)", "Tailwind CSS"],
+    "features": ["Instant Card Grid Filters", "Responsive Image Placeholders", "Visual Bookmarking Mechanics", "Premium Glassmorphism Design"],
+    "role": "Frontend UI/UX Engineer",
+    "date": "June 2025"
   },
   {
     "id": 2,
     "title": "Image Processing",
     "description": "An application for various image processing tasks, including filters, edge detection, and visual enhancements.",
+    "long_description": "A high-performance interactive desktop application built in Python leveraging powerful Computer Vision packages. The utility allows users to upload raw media assets and instantly run mathematical algorithms for Sobel/Canny edge detection, noise cancellation filters, color space transforms, and histogram matching with active slider-controlled adjustment ranges.",
     "category": "Computer Vision",
     "image": "./dist/img/project/image_processing.webp",
-    "link": "https://github.com/Ftthreign/image-processing-python"
+    "link": "https://github.com/Ftthreign/image-processing-python",
+    "tech_stack": ["Python 3", "OpenCV (cv2)", "NumPy", "Tkinter GUI", "Matplotlib"],
+    "features": ["Sobel & Canny Edge Detection", "Gaussian & Median Blur Kernels", "Dynamic Histogram Equalization", "Real-Time Slider Controls"],
+    "role": "Computer Vision Developer",
+    "date": "October 2025"
   },
   {
     "id": 3,
     "title": "MateCritics - Film",
     "description": "An Anime/Movie search and rating application built with React and TypeScript, allowing ratings without requiring login or session.",
-    "category": "React, Typescript",
+    "long_description": "MateCritics - Film is a sleek React-powered digital cinema hub utilizing high-throughput public APIs to serve movie metadata, cast profiles, ratings, and video trailers. The application implements an advanced, sessionless local storage telemetry database, letting visitors dynamically rate and bookmark content without ever going through a registration or login wall.",
+    "category": "React, TypeScript",
     "image": "./dist/img/project/matecritics.webp",
-    "link": "https://matecritic-film.vercel.app/"
+    "link": "https://matecritic-film.vercel.app/",
+    "tech_stack": ["React 18", "TypeScript", "Vite", "Tailwind CSS", "TMDb API"],
+    "features": ["Sessionless Local Rating Engine", "Fuzzy Multi-Criteria Search", "Responsive Grid Layout", "Dynamic Trailer Modal Player"],
+    "role": "Lead Frontend Developer",
+    "date": "March 2026"
   }
 ]

@@ -2,301 +2,624 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Navbar */
+:root {
+  /* Dark Mode default tokens */
+  --obsidian-bg: #050607;
+  --obsidian-surface: #0b0d10;
+  --obsidian-elevated: #11141b;
+  --obsidian-border: #181c24;
+  --obsidian-border-active: #2c3241;
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8; /* slate-400 */
+  --color-grid-dot: rgba(
+    255,
+    255,
+    255,
+    0.015
+  ); /* Softened from 0.04 to make it extremely subtle and premium */
+  --color-grid-line: rgba(
+    255,
+    255,
+    255,
+    0.01
+  ); /* Softened from 0.035 to prevent high-contrast glow */
+  --glass-nav-bg: rgba(5, 6, 7, 0.85);
+  --glow-opacity: 0.25;
 
-.navbar-fixed {
-  @apply fixed z-50 bg-white bg-opacity-60 shadow-sm;
-  backdrop-filter: blur(4px);
+  /* GitHub Contribution Calendar Dark Tokens */
+  --contrib-bg-0: #0e1117;
+  --contrib-border-0: rgba(24, 28, 36, 0.3);
+
+  /* Transparent Variable Tokens for Opacity Fixes */
+  --obsidian-border-50: rgba(24, 28, 36, 0.5);
+  --obsidian-border-30: rgba(24, 28, 36, 0.3);
+  --obsidian-surface-30: rgba(11, 13, 16, 0.3);
+  --obsidian-elevated-40: rgba(17, 20, 27, 0.4);
 }
 
-.hotdog-menu {
-  @apply w-6 mx-auto h-[2px] my-[6px] block bg-blue-700;
+html.light {
+  /* Light Mode tokens */
+  --obsidian-bg: #f8fafc; /* slate-50 */
+  --obsidian-surface: #ffffff;
+  --obsidian-elevated: #f1f5f9; /* slate-100 */
+  --obsidian-border: #e2e8f0; /* slate-200 */
+  --obsidian-border-active: #cbd5e1; /* slate-300 */
+  --text-primary: #0f172a; /* slate-900 */
+  --text-secondary: #475569; /* slate-600 */
+  --color-grid-dot: rgba(0, 0, 0, 0.04);
+  --color-grid-line: rgba(0, 0, 0, 0.025);
+  --glass-nav-bg: rgba(248, 250, 252, 0.85);
+  --glow-opacity: 0.08;
+
+  /* GitHub Contribution Calendar Light Tokens */
+  --contrib-bg-0: #e2e8f0; /* slate-200 */
+  --contrib-border-0: #cbd5e1; /* slate-300 */
+
+  /* Transparent Variable Tokens for Opacity Fixes - Light Mode */
+  --obsidian-border-50: rgba(226, 232, 240, 0.5);
+  --obsidian-border-30: rgba(226, 232, 240, 0.3);
+  --obsidian-surface-30: rgba(255, 255, 255, 0.3);
+  --obsidian-elevated-40: rgba(241, 245, 249, 0.4);
 }
 
-.hotdog-menu:nth-child(2) {
-  @apply w-8 mx-auto bg-red-600;
+@layer base {
+  body {
+    background-color: var(--obsidian-bg);
+    color: var(--text-secondary);
+    @apply font-sans antialiased select-none;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease,
+      border-color 0.3s ease;
+  }
+
+  /* Custom high-performance dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--obsidian-bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--obsidian-border);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--obsidian-border-active);
+  }
 }
 
-.hotdog-menu-active > span:first-child {
-  @apply -rotate-45 bg-primary;
-}
+@layer components {
+  /* Vercel-style Dotted Grid Overlay */
+  .dotted-grid {
+    background-image: radial-gradient(var(--color-grid-dot) 1px, transparent 0);
+    background-size: 24px 24px;
+    transition: background-image 0.3s ease;
+  }
 
-.hotdog-menu-active > span:last-child {
-  @apply rotate-45 bg-primary;
-}
+  /* Hero Section Grid Box Pattern */
+  .hero-grid-pattern {
+    background-size: 50px 50px;
+    background-image:
+      linear-gradient(to right, var(--color-grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--color-grid-line) 1px, transparent 1px);
+    transition: background-image 0.3s ease;
+  }
 
-.hotdog-menu-active > span:nth-child(2) {
-  animation: scale-out-left 0.3s both;
-}
-@keyframes scale-out-left {
-  0% {
-    transform: scale(1);
-    transform-origin: 0% 50%;
+  /* Obsidian Spotlight card pattern */
+  .spotlight-card {
+    background-color: var(--obsidian-surface);
+    border-color: var(--obsidian-border);
+    @apply relative overflow-hidden border rounded-xl transition-all duration-300;
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  html.light .spotlight-card {
+    box-shadow: 0 4px 20px -2px rgba(148, 163, 184, 0.08);
+  }
+
+  .spotlight-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 12px;
+    padding: 1px;
+    background: radial-gradient(
+      300px circle at var(--mouse-x, 0px) var(--mouse-y, 0px),
+      rgba(99, 102, 241, 0.22) 0%,
+      transparent 80%
+    );
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 2;
+  }
+  .spotlight-card:hover::before {
     opacity: 1;
   }
-  100% {
-    transform: scale(0);
-    transform-origin: 0% 50%;
-    opacity: 1;
+  .spotlight-card:hover {
+    @apply -translate-y-1;
+    border-color: var(--obsidian-border-active);
+    box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.15);
+  }
+
+  /* Glow element backlight */
+  .spotlight-glow {
+    @apply absolute w-[300px] h-[300px] pointer-events-none rounded-full filter blur-[40px];
+    background: radial-gradient(
+      circle,
+      rgba(99, 102, 241, var(--glow-opacity)) 0%,
+      transparent 70%
+    );
+    transition: background 0.3s ease;
+  }
+
+  /* Tech Skill badges */
+  .tech-badge {
+    background-color: var(--obsidian-elevated);
+    border-color: var(--obsidian-border);
+    color: var(--text-secondary);
+    @apply inline-flex items-center gap-1.5 border text-xs px-3 py-1.5 rounded-md font-mono select-none transition-all duration-200 hover:border-obsidian-border-active;
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  html.light .tech-badge {
+    color: var(--text-primary);
+  }
+
+  /* Glassmorphism Navigation */
+  .glass-navbar {
+    @apply fixed top-0 left-0 w-full z-50 transition-all duration-300;
+  }
+  .glass-navbar-scrolled {
+    background-color: var(--glass-nav-bg);
+    border-color: var(--obsidian-border);
+    @apply backdrop-blur-md border-b shadow-lg;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  }
+
+  /* Form Elements */
+  .dark-input {
+    background-color: var(--obsidian-surface);
+    border-color: var(--obsidian-border);
+    color: var(--text-primary);
+    @apply w-full border rounded-lg px-4 py-3 placeholder-slate-500 focus:outline-none focus:border-electric-indigo focus:ring-1 focus:ring-electric-indigo/30 transition-all duration-200 font-sans;
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      color 0.3s ease;
   }
 }
 
-/* Toggle Dark mode */
-/* #dark-toggle:checked ~ label div.toggle-circle {
-  @apply translate-x-3;
-} */
-
-/* Resume Button  */
-.cta {
-  @apply relative m-auto py-3 px-4;
-  transition: all 0.2s ease;
-  border: none;
-  background: none;
+/* ==========================================================================
+   GLOBAL MOUSE SPOTLIGHT BOOSTER FOR HERO SECTION
+   ========================================================================== */
+#hero-spotlight {
+  background-image: radial-gradient(
+    circle 450px at var(--mouse-x, 0px) var(--mouse-y, 0px),
+    rgba(99, 102, 241, 0.16) 0%,
+    transparent 80%
+  ) !important;
+  transition: opacity 0.3s ease;
 }
 
-.cta:before {
-  @apply content-[''] absolute top-0 left-0 block rounded-[50px] w-[45px] h-[45px];
-  background: #b1dae7;
-  transition: all 0.3s ease;
+html.light #hero-spotlight {
+  background-image: radial-gradient(
+    circle 450px at var(--mouse-x, 0px) var(--mouse-y, 0px),
+    rgba(99, 102, 241, 0.22) 0%,
+    transparent 80%
+  ) !important;
 }
 
-.cta span {
-  @apply relative text-lg;
-  letter-spacing: 0.05em;
-  color: black;
+/* Soften BASH Terminal shadow & outer neon glow in Light Mode */
+html.light #terminal-container {
+  box-shadow:
+    0 10px 30px -8px rgba(15, 23, 42, 0.06),
+    0 4px 15px -3px rgba(15, 23, 42, 0.04) !important;
 }
 
-.cta:hover:before {
-  @apply w-full bg-green-500;
+html.light .group div.bg-electric-indigo\/10 {
+  opacity: 0.12 !important;
 }
 
-.cta:active {
-  transform: scale(0.95);
+/* Dynamic global overrides for light mode to prevent invisible text */
+html.light .text-white,
+html.light .group-hover\:text-white:hover,
+html.light [class*="hover:text-white"]:hover,
+html.light [class*="text-slate-200"] {
+  color: var(--text-primary) !important;
+}
+html.light .text-slate-400 {
+  color: var(--text-secondary) !important;
+}
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+html.light .text-slate-500 {
+  color: #475569 !important;
 }
 
-.animate-pulse {
-  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+html.light .bg-obsidian-bg {
+  background-color: var(--obsidian-bg) !important;
 }
-@keyframes pulse {
-  0%,
-  100% {
-    opacity: 0.4;
-  }
-  50% {
-    opacity: 0.6;
-  }
+html.light .bg-obsidian-surface {
+  background-color: var(--obsidian-surface) !important;
 }
-
-.animate-bounce {
-  animation: bounce 1s infinite;
+html.light .bg-obsidian-elevated {
+  background-color: var(--obsidian-elevated) !important;
 }
-@keyframes bounce {
-  0%,
-  100% {
-    transform: translateY(-25%);
-    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
-  }
-  50% {
-    transform: translateY(0);
-    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
-  }
+html.light .border-obsidian-border {
+  border-color: var(--obsidian-border) !important;
 }
 
-.animate-spin {
-  animation: spin 1s linear infinite;
-}
-@keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.gradient-text-teal-cyan-blue {
-  background-image: linear-gradient(to right, #14b8a6, #06b6d4, #3b82f6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+/* Custom overrides for specific light mode buttons/cards */
+html.light .spotlight-card h1,
+html.light .spotlight-card h2,
+html.light .spotlight-card h3,
+html.light .spotlight-card h4,
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4 {
+  color: var(--text-primary) !important;
 }
 
-/* Dark mode specific styles for backgrounds and text */
-.dark .dark\:from-slate-900 {
+/* Certificate categories custom border override */
+html.light .border-obsidian-border\/50 {
+  border-color: var(--obsidian-border) !important;
+}
+
+/* Active navigation link in Light Mode */
+html.light #header-injection-point nav a.text-white {
+  color: var(--text-primary) !important;
+}
+
+/* Hero primary CTA (Download Resume) in Light Mode - High Contrast Fixed */
+html.light a.bg-white.text-black,
+html.light a.bg-white.text-black:hover,
+html.light a.bg-white.text-black:focus,
+html.light a[href*="drive.google.com"],
+html.light a[href*="drive.google.com"]:hover {
+  background-color: #6366f1 !important; /* solid purple always */
+  color: #ffffff !important;
+  box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.3) !important;
+}
+html.light a.bg-white.text-black:hover,
+html.light a[href*="drive.google.com"]:hover {
+  background-color: #4f46e5 !important; /* slightly darker purple on hover */
+}
+
+/* Secondary outline CTA / Repository / Category buttons in Light Mode */
+html.light a.bg-obsidian-surface,
+html.light a.bg-obsidian-elevated,
+html.light button.bg-obsidian-surface,
+html.light button.bg-obsidian-elevated,
+html.light div.bg-obsidian-surface {
+  background-color: var(--obsidian-elevated) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-primary) !important;
+}
+
+html.light a.bg-obsidian-surface:hover,
+html.light a.bg-obsidian-elevated:hover,
+html.light button.bg-obsidian-surface:hover,
+html.light button.bg-obsidian-elevated:hover {
+  background-color: var(--obsidian-border) !important;
+  border-color: var(--obsidian-border-active) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Project images grayscale reset */
+html.light .aspect-video img {
+  opacity: 0.95 !important;
+  filter: none !important;
+}
+
+/* Experience Category filter buttons override */
+html.light .category-btn {
+  background-color: var(--obsidian-surface) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-secondary) !important;
+}
+html.light .category-btn.bg-white {
+  background-color: var(--text-primary) !important;
+  color: var(--obsidian-surface) !important;
+  border-color: var(--text-primary) !important;
+}
+
+/* Ensure all boxicons icons are fully visible and dark in Light Mode */
+html.light .bx {
+  color: var(--text-primary) !important;
+}
+html.light a.bg-white.text-black .bx,
+html.light a.bg-white .bx,
+html.light .category-btn.bg-white .bx,
+html.light a[href*="drive.google.com"] .bx {
+  color: #ffffff !important;
+}
+
+/* Hero Section specific unreadable name heading fix */
+html.light h1 span.bg-clip-text {
   background-image: linear-gradient(
-    to bottom right,
-    #0f172a,
-    var(--tw-gradient-via-color),
-    var(--tw-gradient-to-color)
-  );
-}
-.dark .dark\:via-teal-900 {
-  --tw-gradient-via-color: #134e4a;
-}
-.dark .dark\:to-cyan-900 {
-  --tw-gradient-to-color: #164e63;
-}
-.dark .dark\:bg-slate-800\/80 {
-  background-color: rgba(30, 41, 59, 0.8);
-}
-.dark .dark\:bg-slate-800\/90 {
-  background-color: rgba(30, 41, 59, 0.9);
-}
-.dark .dark\:text-slate-300 {
-  color: #cbd5e1;
-}
-.dark .dark\:text-slate-400 {
-  color: #94a3b8;
-}
-.dark .dark\:text-white {
-  color: #ffffff;
-}
-.dark .dark\:bg-slate-700 {
-  background-color: #334155;
-}
-.dark .dark\:border-slate-600 {
-  border-color: #475569;
-}
-.dark .dark\:hover\:bg-teal-900\/20:hover {
-  background-color: rgba(15, 118, 107, 0.2);
-} /* Adjusted to mimic dark:hover effect */
-.dark .dark\:bg-blue-900\/20 {
-  background-color: rgba(37, 99, 235, 0.2);
-}
-.dark .dark\:border-blue-800 {
-  border-color: #1e40af;
-}
-.dark .dark\:text-blue-400 {
-  color: #60a5fa;
-}
-.dark .dark\:text-blue-300 {
-  color: #93c5fd;
+    to right,
+    #0f172a 10%,
+    #1e293b 50%,
+    #475569 100%
+  ) !important;
+  color: transparent !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
 }
 
-@keyframes slow-pulse {
-  0%,
-  100% {
-    transform: scale(1);
-    opacity: 0.7;
-  }
-  50% {
-    transform: scale(1.05);
-    opacity: 1;
-  }
-}
-.animate-slow-pulse {
-  animation: slow-pulse 8s infinite ease-in-out; /* Slower animation duration */
+/* Role text default selection for unreadable titles */
+html.light #role-fadhil {
+  color: var(--text-primary) !important;
 }
 
-/* .bg-grid-slate-100\/50 {
-  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(148 163 184 / 0.5)'%3e%3cpath d='m0 .5h32m-32 32v-32'/%3e%3c/svg%3e");
-} */
-
-.experience-card {
-  transition: all 0.5s ease-in-out;
-}
-.experience-card:hover {
-  transform: scale(1.02);
-}
-.experience-card.selected {
-  transform: scale(1.05);
-}
-.expandable-content {
-  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.expandable-content.expanded {
-  max-height: 24rem;
-  opacity: 1;
-}
-.expandable-content.collapsed {
-  max-height: 0;
-  opacity: 0;
-}
-.chevron-icon {
-  transition: transform 0.3s ease;
-}
-.chevron-icon.rotated {
-  transform: rotate(90deg);
+/* Navbar logo brightness invert */
+html.light #header-injection-point img {
+  filter: invert(0.8) brightness(0.2) !important;
 }
 
-.glass-effect {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+/* Navbar dynamic hover background correction */
+html.light #header-injection-point nav a {
+  transition: all 0.2s ease;
+}
+html.light #header-injection-point nav a:hover {
+  background-color: var(--obsidian-elevated) !important;
+  color: var(--text-primary) !important;
 }
 
-.mesh-gradient {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  background-size: 400% 400%;
-  animation: gradientShift 8s ease infinite;
+/* Ensure timeline borders are fully visible in Light Mode */
+html.light .border-obsidian-border {
+  border-color: var(--obsidian-border) !important;
 }
 
-@keyframes gradientShift {
-  0% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%;
-  }
+/* Extra premium touch to keep experience logo wrappers neat */
+html.light .w-14.h-14.bg-obsidian-elevated img {
+  opacity: 1 !important;
 }
 
-.experience-card {
-  position: relative;
-  overflow: hidden;
-  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+/* ==========================================================================
+   COMMAND CENTER (FAB & MODAL) LIGHT MODE SPECIFIC ADJUSTMENTS
+   ========================================================================== */
+html.light #cmd-fab-btn {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-secondary) !important;
+  box-shadow: 0 10px 25px -5px rgba(148, 163, 184, 0.15) !important;
 }
 
-.experience-card:hover {
-  transform: translateY(-8px);
+html.light #cmd-fab-btn:hover {
+  border-color: var(--electric-indigo) !important;
+  color: var(--text-primary) !important;
 }
 
-.experience-card.selected {
-  transform: translateY(-4px);
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+html.light #cmd-fab-btn kbd {
+  background-color: var(--obsidian-bg) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-secondary) !important;
 }
 
-.experience-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.2),
-    transparent
-  );
-  transition: left 0.5s;
+/* Modal box parent overlay backdrop override */
+html.light #cmd-palette {
+  background-color: rgba(
+    15,
+    23,
+    42,
+    0.15
+  ) !important; /* soft dark overlay for high readability */
+  backdrop-filter: blur(8px) !important;
 }
 
-.experience-card:hover::before {
-  left: 100%;
+/* Modal Box frame */
+html.light #cmd-palette-box {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  border-color: var(--obsidian-border) !important;
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.08) !important;
 }
 
-.expandable-content.collapsed {
-  max-height: 0;
-  opacity: 0;
+/* Modal search header */
+html.light #cmd-palette-box div.border-b {
+  background-color: rgba(248, 250, 252, 0.8) !important;
+  border-color: var(--obsidian-border) !important;
 }
 
-.expandable-content.expanded {
-  max-height: 1000px;
-  opacity: 1;
+/* Search input typing text visibility */
+html.light #cmd-search {
+  color: var(--text-primary) !important;
 }
 
-.chevron-icon.rotated {
-  transform: rotate(90deg);
+/* Keyboard escape indicator cap */
+html.light #cmd-palette-box kbd {
+  background-color: var(--obsidian-bg) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-secondary) !important;
 }
 
-.category-btn.active {
-  background: linear-gradient(to right, #f59e0b, #ea580c);
-  color: white;
-  box-shadow: 0 4px 14px 0 rgba(245, 158, 11, 0.39);
+/* Modal Footer */
+html.light #cmd-palette-box div.border-t {
+  background-color: rgba(248, 250, 252, 0.9) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-secondary) !important;
 }
 
-.bg-grid-slate-100\/50 {
-  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(148 163 184 / 0.05)'%3e%3cpath d='m0 .5h32m-32 32v-32'/%3e%3c/svg%3e");
+/* Navigation items in command list */
+html.light #cmd-list > div {
+  transition: all 0.15s ease;
+}
+
+/* Inactive list items */
+html.light #cmd-list > div.text-slate-400 {
+  color: var(--text-secondary) !important;
+  border-color: transparent !important;
+}
+
+html.light #cmd-list > div.text-slate-400:hover {
+  background-color: var(--obsidian-elevated) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Active / Selected list item */
+html.light #cmd-list > div.bg-electric-indigo\/10 {
+  background-color: rgba(99, 102, 241, 0.08) !important;
+  border-color: rgba(99, 102, 241, 0.3) !important;
+  color: var(--electric-indigo) !important;
+}
+
+html.light #cmd-list > div.bg-electric-indigo\/10 span {
+  color: var(--electric-indigo) !important;
+}
+
+html.light #cmd-list > div span.text-\[9px\] {
+  background-color: var(--obsidian-elevated) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-secondary) !important;
+}
+
+/* ==========================================================================
+   GITHUB HEATMAP TOOLTIP LIGHT MODE SPECIFIC ADJUSTMENTS
+   ========================================================================== */
+html.light #grid-tooltip {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-primary) !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light #grid-tooltip strong {
+  color: #6366f1 !important;
+}
+
+/* ==========================================================================
+   PROJECT DETAIL MODAL SPRING TRANSITIONS & STYLES
+   ========================================================================== */
+#project-detail-modal {
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#project-modal-box {
+  transition:
+    transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+    opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Light Mode Overrides for Project Modal details to guarantee readability */
+html.light #project-detail-modal h3,
+html.light #project-detail-modal h4 {
+  color: var(--text-primary) !important;
+}
+
+html.light #project-detail-modal p,
+html.light #project-detail-modal li span {
+  color: var(--text-secondary) !important;
+}
+
+html.light #project-detail-modal li i.text-electric-indigo {
+  color: #6366f1 !important;
+}
+
+/* ==========================================================================
+   OPACITY MODIFIER FIXES FOR CSS VARIABLES (PREVENTS CURRENTCOLOR FALLBACK)
+   ========================================================================== */
+.border-obsidian-border\/50 {
+  border-color: var(--obsidian-border-50) !important;
+}
+.border-obsidian-border\/30 {
+  border-color: var(--obsidian-border-30) !important;
+}
+.bg-obsidian-surface\/30 {
+  background-color: var(--obsidian-surface-30) !important;
+}
+.bg-obsidian-elevated\/40 {
+  background-color: var(--obsidian-elevated-40) !important;
+}
+
+/* ==========================================================================
+   EXPERIENCE PAGE BRAND LOGO & CONTACT BUTTON LIGHT MODE ENHANCEMENTS
+   ========================================================================== */
+
+/* Keep experience logo containers dark in Light Mode to preserve white brand logos */
+html.light #experiences .w-14.h-14.bg-obsidian-elevated,
+html.light .spotlight-card .w-14.h-14.bg-obsidian-elevated {
+  background-color: #0b0d10 !important;
+  border-color: #181c24 !important;
+  box-shadow: 0 4px 15px -3px rgba(15, 23, 42, 0.15) !important;
+}
+
+html.light #experiences .w-14.h-14.bg-obsidian-elevated img,
+html.light .spotlight-card .w-14.h-14.bg-obsidian-elevated img {
+  opacity: 0.95 !important;
+  filter: none !important; /* ensure colored and white details are fully sharp and visible */
+}
+
+/* Always keep WhatsApp icon glowing brand green across all modes and bypass general bx overrides */
+#whatsapp-icon.bx,
+#whatsapp-icon.bxl-whatsapp,
+#whatsapp-icon {
+  color: #10b981 !important;
+}
+
+/* Light Mode specific high-contrast WhatsApp button overrides */
+html.light #whatsapp-direct-btn {
+  background-color: #ffffff !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-primary) !important;
+  box-shadow: 0 10px 25px -5px rgba(148, 163, 184, 0.1) !important;
+  transition: all 0.2s ease;
+}
+
+html.light #whatsapp-direct-btn:hover {
+  background-color: var(--obsidian-elevated) !important;
+  border-color: var(--obsidian-border-active) !important;
+  box-shadow: 0 10px 25px -5px rgba(148, 163, 184, 0.15) !important;
+}
+
+/* ==========================================================================
+   REDESIGN MAJOR UPDATE MODAL SPRING TRANSITIONS
+   ========================================================================== */
+#redesign-modal {
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#redesign-modal-box {
+  transition:
+    transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+    opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Light Mode support for Redesign Modal to ensure high contrast readability */
+html.light #redesign-modal h3 {
+  color: var(--text-primary) !important;
+}
+
+html.light #redesign-modal p,
+html.light #redesign-modal li span {
+  color: var(--text-secondary) !important;
+}
+
+html.light #redesign-modal li i {
+  color: #6366f1 !important;
+}
+
+html.light #redesign-modal kbd {
+  background-color: var(--obsidian-bg) !important;
+  border-color: var(--obsidian-border) !important;
+  color: var(--text-secondary) !important;
 }
